@@ -1,0 +1,8 @@
+<resources>
+    <style name="Fiesta" parent="android:style/Theme.Material.NoActionBar.Fullscreen">
+        <item name="android:windowBackground">#180b46</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:colorAccent">#ffe14b</item>
+        <item name="android:windowActionModeOverlay">true</item>
+    </style>
+</resources>

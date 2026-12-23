@@ -1,0 +1,158 @@
+¿Cuántos lados tiene un hexágono?|Seis/6|Cuatro|Cinco|Ocho
+¿Qué planeta es conocido como el planeta rojo?|Marte|Mercurio|Venus|Júpiter
+¿Cuál es el océano más grande de la Tierra?|Pacífico|Atlántico|Índico|Ártico
+¿Qué órgano bombea la sangre por el cuerpo?|Corazón|Estómago|Pulmón|Hígado
+¿Qué gas toman las plantas del aire para hacer la fotosíntesis?|Dióxido de carbono/CO2|Oxígeno|Helio|Hidrógeno
+¿Cuál es el satélite natural de la Tierra?|La Luna|El Sol|Venus|Europa
+¿Qué animal es el más grande que vive actualmente en la Tierra?|Ballena azul|Elefante africano|Jirafa|Tiburón blanco
+¿Cuál es el mamífero terrestre más veloz en una carrera corta?|Guepardo/chita|León|Gacela|Caballo
+¿Cuántas patas tiene una araña sana?|Ocho/8|Seis|Diez|Cuatro
+¿Qué animal terrestre destaca por ser el más alto?|Jirafa|Elefante|Avestruz|Camello
+¿Cuántos corazones tiene un pulpo?|Tres/3|Uno|Dos|Cuatro
+¿Qué mamífero puede volar batiendo sus propias alas?|Murciélago|Ardilla voladora|Colibrí|Ornitorrinco
+¿Cuál de estas aves es incapaz de volar?|Pingüino|Águila|Loro|Paloma
+¿Qué felino suele tener una gran melena en el macho adulto?|León|Jaguar|Tigre|Lince
+¿Qué insecto produce miel y vive en colmenas?|Abeja|Grillo|Escarabajo|Mariposa
+¿Cuál de estos animales pasa por una fase de renacuajo?|Rana|Iguana|Sardina|Medusa
+¿Qué animal marino tiene forma de estrella y puede regenerar brazos?|Estrella de mar|Pez globo|Caballito de mar|Tortuga
+¿Cuál de estos animales es un reptil?|Cocodrilo|Salamandra|Sapo|Delfín
+¿Qué animal lleva un caparazón y puede vivir más de cien años?|Tortuga gigante|Cangrejo de río|Caracol de jardín|Escarabajo
+¿Qué animal es famoso por cambiar de color y mover sus ojos por separado?|Camaleón|Cebra|Gorila|Ajolote
+¿Cuál de estos animales es un mamífero que pone huevos?|Ornitorrinco|Koala|Perezoso|Panda
+¿Qué comen principalmente los pandas gigantes?|Bambú|Eucalipto|Manzanas|Insectos
+¿Qué parte de la planta absorbe la mayor parte del agua del suelo?|Raíz|Flor|Fruto|Hoja
+¿Qué sustancia da el color verde a muchas hojas?|Clorofila|Melanina|Calcio|Hemoglobina
+¿Cómo se llama el paso de líquido a gas en la superficie del agua?|Evaporación|Congelación|Condensación|Fusión
+¿A qué temperatura hierve el agua pura al nivel del mar?|100 °C/cien grados|50 °C|80 °C|120 °C
+¿Cómo se llama el agua en estado sólido?|Hielo|Vapor|Niebla|Rocío
+¿Qué metal es líquido a temperatura ambiente de 20 °C?|Mercurio|Cobre|Estaño|Plata
+¿Cuál es el símbolo químico del oro?|Au|Ag|O|Fe
+¿Qué elemento se representa con la letra H en la tabla periódica?|Hidrógeno|Helio|Hierro|Hafnio
+¿Cuál es la fórmula química del agua?|H₂O/h2o/hache dos o|CO₂|O₂|NaCl
+¿Qué gas es el más abundante en nuestra atmósfera?|Nitrógeno|Oxígeno|Hidrógeno|Argón
+¿Qué partícula del átomo tiene carga negativa?|Electrón|Neutrón|Protón|Fotón
+¿Qué fuerza nos mantiene sobre el suelo?|Gravedad|Fricción|Magnetismo|Tensión
+¿Qué viaja más rápido en el aire?|La luz|El sonido|El viento|Un avión comercial
+¿Qué instrumento mide la temperatura?|Termómetro|Barómetro|Telescopio|Cronómetro
+¿Qué instrumento se usa para medir la presión atmosférica?|Barómetro|Microscopio|Anemómetro|Brújula
+¿En qué unidad se mide la corriente eléctrica?|Amperio|Voltio|Metro|Julio
+¿Cómo se llama nuestra galaxia?|Vía Láctea|Andrómeda|Centauro|Osa Mayor
+¿Cuál es el planeta más grande del sistema solar?|Júpiter|Saturno|Urano|Neptuno
+¿Qué planeta es el más cercano al Sol?|Mercurio|Venus|Marte|Tierra
+¿Qué planeta destaca por su gran sistema de anillos visibles con un telescopio pequeño?|Saturno|Marte|Venus|Mercurio
+¿Cuánto tarda aproximadamente la Tierra en dar una vuelta al Sol?|Un año/365 días|Un día|Un mes|Una semana
+¿Qué fenómeno ocurre cuando la Luna se interpone entre el Sol y la Tierra y tapa el Sol?|Eclipse solar|Eclipse lunar|Equinoccio|Solsticio
+¿Qué astro es una estrella?|Sol|Luna|Marte|Saturno
+¿En qué dirección sale el Sol en los equinoccios?|Este/oriente|Oeste|Norte|Sur
+¿Qué órgano usamos principalmente para pensar?|Cerebro|Hígado|Riñón|Páncreas
+¿Cuál es el órgano más grande del cuerpo humano por superficie externa?|Piel|Corazón|Ojo|Estómago
+¿Qué hueso es el más largo del cuerpo humano?|Fémur|Radio|Húmero|Tibia
+¿Qué parte del oído vibra cuando la alcanzan las ondas sonoras?|Tímpano|Pupila|Retina|Amígdala
+¿Qué órganos filtran la sangre y producen orina?|Riñones|Pulmones|Oídos|Intestinos
+¿Qué vitamina produce la piel al recibir luz solar adecuada?|Vitamina D/D|Vitamina A|Vitamina B12|Vitamina C
+¿Qué células de la sangre transportan la mayor parte del oxígeno?|Glóbulos rojos/eritrocitos|Glóbulos blancos|Plaquetas|Neuronas
+¿Cuántos dientes tiene una dentadura adulta completa con muelas del juicio?|32/treinta y dos|20|28|36
+¿Cuántos minutos hay en dos horas y media?|150/ciento cincuenta|120|135|180
+¿Cuántos meses del año tienen exactamente 30 días?|Cuatro/4|Tres|Cinco|Seis
+¿Cuántos días tiene un año bisiesto?|366|364|365|367
+¿Cuántos años hay en un siglo?|100/cien|10|50|1000
+¿Cuántos centímetros forman un metro?|100/cien|10|1000|60
+¿Cuántos mililitros son medio litro?|500/quinientos|50|100|250
+¿Qué número romano vale cincuenta?|L|V|X|C
+¿Cuánto suman los ángulos interiores de un triángulo plano?|180 grados/180|90 grados|270 grados|360 grados
+¿Cuántas caras tiene un cubo?|Seis/6|Cuatro|Ocho|Doce
+¿Cuál es la raíz cuadrada positiva de 144?|12/doce|11|14|16
+¿Cuánto es el 25 % de 200?|50/cincuenta|25|75|100
+¿Cuál de estos números es primo?|17/diecisiete|21|25|27
+¿Cuál es el siguiente número de la serie 2, 4, 8, 16… si se duplica cada vez?|32|18|24|64
+¿Qué fracción equivale al 50 %?|Un medio/la mitad|Un tercio|Un cuarto|Dos tercios
+¿Cómo se llama un triángulo de tres lados iguales?|Equilátero|Isósceles no equilátero|Escaleno|Rectángulo
+¿Cuál es el continente más grande por superficie?|Asia|África|Europa|Oceanía
+¿En qué continente está el desierto del Sahara?|África|Asia|América|Europa
+¿Cómo se llama la cordillera que recorre la parte occidental de Sudamérica?|Los Andes|Los Alpes|Los Pirineos|El Himalaya
+¿Qué río atraviesa la ciudad de París?|Sena|Támesis|Danubio|Nilo
+¿Cuál es la montaña más alta sobre el nivel del mar?|Everest|K2|Aconcagua|Kilimanjaro
+¿Qué línea imaginaria divide la Tierra en hemisferios norte y sur?|Ecuador|Meridiano de Greenwich|Trópico de Cáncer|Círculo Polar Ártico
+¿Qué océano se encuentra entre América y Europa?|Atlántico|Índico|Pacífico|Antártico
+¿Cuál es la isla más grande del mundo si excluimos los continentes?|Groenlandia|Cuba|Madagascar|Islandia
+¿Cuál es el lago de mayor superficie de México?|Chapala|Pátzcuaro|Cuitzeo|Bacalar
+¿Qué estado mexicano es el más grande por superficie?|Chihuahua|Sonora|Jalisco|Durango
+¿Cuántas entidades federativas tiene México, contando la Ciudad de México?|32/treinta y dos|30|31|33
+¿En qué estado mexicano se ubica Chichén Itzá?|Yucatán|Oaxaca|Chiapas|Quintana Roo
+¿En qué estado mexicano está la zona arqueológica de Monte Albán?|Oaxaca|Tabasco|Morelos|Guerrero
+¿Qué ciudad mexicana es conocida como la Perla de Occidente?|Guadalajara|Monterrey|Puebla|Mérida
+¿Qué ciudad mexicana se asocia con el Cerro de la Silla?|Monterrey|Veracruz|Morelia|Querétaro
+¿En qué estado mexicano se encuentran las Barrancas del Cobre?|Chihuahua|Zacatecas|Sonora|Puebla
+¿Cómo se llama el punto más alto de México?|Pico de Orizaba/Citlaltépetl|Popocatépetl|Nevado de Toluca|Iztaccíhuatl
+¿Qué ave aparece en el escudo nacional de México?|Águila real/águila|Halcón|Cóndor|Quetzal
+¿Qué animal sostiene el águila en el escudo mexicano?|Serpiente/víbora|Pez|Ratón|Iguana
+¿Sobre qué planta se posa el águila del escudo mexicano?|Nopal|Maguey|Pino|Ceiba
+¿Cuál es la flor nacional de México?|Dalia|Rosa|Orquídea|Nochebuena
+¿Qué civilización levantó la ciudad de Tenochtitlan?|Mexica/azteca|Inca|Zapoteca|Olmeca
+¿Qué cultura es conocida por sus grandes cabezas de piedra en el Golfo de México?|Olmeca|Tolteca|Purépecha|Mixteca
+¿En qué año inició la lucha por la Independencia de México?|1810|1821|1910|1521
+¿Quién encabezó el Grito de Dolores?|Miguel Hidalgo/Hidalgo|Benito Juárez|Pancho Villa|Emiliano Zapata
+¿Qué celebración histórica mexicana corresponde al 5 de mayo?|Batalla de Puebla|Día de la Bandera|Independencia|Revolución
+¿En qué año inició la Revolución mexicana?|1910|1810|1920|1857
+¿Qué presidente mexicano nació en Guelatao, Oaxaca?|Benito Juárez/Juárez|Lázaro Cárdenas|Francisco I. Madero|Venustiano Carranza
+¿Qué fecha conmemora la promulgación de la Constitución mexicana de 1917?|5 de febrero|24 de febrero|16 de septiembre|20 de noviembre
+¿Cómo se apodaba a Emiliano Zapata?|Caudillo del Sur|Centauro del Norte|Benemérito de las Américas|Siervo de la Nación
+¿Qué héroe mexicano se llamó a sí mismo Siervo de la Nación?|José María Morelos/Morelos|Miguel Hidalgo|Vicente Guerrero|Ignacio Zaragoza
+¿Qué lengua dio al español la palabra «chocolate»?|Náhuatl|Griego|Latín|Quechua
+¿Qué ingrediente es la base de las tortillas tradicionales de nixtamal?|Maíz|Trigo|Avena|Arroz
+¿Qué semilla se usa para elaborar chocolate?|Cacao|Café|Vainilla|Girasol
+¿Con qué grano se prepara tradicionalmente el pozole?|Maíz cacahuazintle/maíz|Arroz|Trigo|Avena
+¿Qué ingrediente le da a la cochinita pibil su tono rojizo?|Semillas de achiote/achiote|Jamaica|Fresa|Betabel
+¿Cuál es la base de la nogada tradicional poblana?|Nuez de Castilla/nuez|Coco|Piña|Durazno
+¿Qué chile seco se obtiene al ahumar y secar un jalapeño?|Chipotle|Ancho|Pasilla|Guajillo
+¿Cuál de estos platillos es típico de Yucatán?|Cochinita pibil|Cabrito al pastor|Torta ahogada|Machaca
+¿Qué flor anaranjada se usa mucho en el Día de Muertos?|Cempasúchil|Tulipán|Girasol|Azucena
+¿Qué bebida mexicana se elabora con la flor de un hibisco?|Agua de jamaica/jamaica|Horchata|Tepache|Tejuino
+¿Quién escribió «Don Quijote de la Mancha»?|Miguel de Cervantes/Cervantes|Lope de Vega|Pablo Neruda|Federico García Lorca
+¿Quién escribió «Cien años de soledad»?|Gabriel García Márquez/García Márquez|Juan Rulfo|Mario Vargas Llosa|Octavio Paz
+¿Quién escribió «Romeo y Julieta»?|William Shakespeare/Shakespeare|Charles Dickens|Julio Verne|Oscar Wilde
+¿De qué país era el poeta Pablo Neruda?|Chile|Perú|México|España
+¿Quién escribió «El principito»?|Antoine de Saint-Exupéry/Saint Exupéry|Julio Verne|Victor Hugo|Alejandro Dumas
+¿Quién pintó la Mona Lisa?|Leonardo da Vinci/Da Vinci|Miguel Ángel|Rafael|Rembrandt
+¿Quién pintó «La noche estrellada» de 1889?|Vincent van Gogh/Van Gogh|Salvador Dalí|Claude Monet|Pablo Picasso
+¿Qué español pintó el «Guernica»?|Pablo Picasso/Picasso|Diego Velázquez|Francisco de Goya|Joan Miró
+¿Qué artista pintó los relojes blandos en «La persistencia de la memoria»?|Salvador Dalí/Dalí|Monet|Rembrandt|Goya
+¿En qué museo de París se expone la Mona Lisa?|Louvre|Orsay|Prado|Reina Sofía
+¿Qué artista esculpió el famoso David de mármol de Florencia de 1504?|Miguel Ángel|Leonardo da Vinci|Rodin|Bernini
+¿Qué compositor creó la Novena Sinfonía que incluye la «Oda a la alegría»?|Beethoven|Mozart|Vivaldi|Chopin
+¿Cuántas cuerdas suele tener una guitarra clásica?|Seis/6|Cuatro|Cinco|Ocho
+¿Cuántas teclas tiene un piano moderno estándar?|88|66|72|100
+¿Qué instrumento mide el ritmo con pulsos regulares para practicar música?|Metrónomo|Diapasón|Atril|Trombón
+¿Qué música se asocia con el baile del jarabe tapatío?|Mariachi|Reggae|Tango|Flamenco
+¿Qué género musical se originó en Jamaica a finales de los años sesenta?|Reggae|Vals|Mariachi|Bolero
+¿Qué banda británica fue conocida como los cuatro de Liverpool?|The Beatles/Los Beatles|Queen|Oasis|Pink Floyd
+¿Cuántos jugadores de cada equipo inician en cancha un partido de futbol reglamentario completo?|11/once|9|10|12
+¿Qué país ganó el Mundial masculino de futbol de 1986 celebrado en México?|Argentina|Brasil|Italia|Alemania
+¿En qué deporte se anota un jonrón?|Béisbol|Tenis|Futbol|Golf
+¿Cuántos puntos vale un tiro libre encestado en basquetbol?|Uno/1|Dos|Tres|Cuatro
+¿Qué deporte utiliza una red, raquetas y un volante de plumas?|Bádminton|Tenis|Pádel|Squash
+¿En qué deporte se disputa Wimbledon?|Tenis|Golf|Rugby|Ciclismo
+¿Cuántos aros tiene el símbolo de los Juegos Olímpicos?|Cinco/5|Cuatro|Seis|Siete
+¿Qué deporte se practica en el Tour de Francia?|Ciclismo|Atletismo|Natación|Esquí
+¿De qué color es la tarjeta que expulsa a un futbolista?|Rojo|Amarillo|Verde|Azul
+¿Cómo se llama el lanzamiento desde los once metros en futbol?|Penal/penalti|Tiro de esquina|Saque de banda|Saque de meta
+¿Qué pieza de ajedrez se desplaza en forma de L?|Caballo|Torre|Alfil|Reina
+¿Cuántas casillas tiene un tablero de ajedrez?|64|48|81|100
+¿Qué pieza de ajedrez solo recorre diagonales?|Alfil|Torre|Caballo|Rey
+¿Cuál es el número máximo de puntos en una ficha de dominó doble seis?|12/doce|6|10|14
+¿Cuántos colores tiene un cubo de Rubik clásico resuelto de 3 por 3?|Seis/6|Tres|Cuatro|Nueve
+¿Qué invento se relaciona con los hermanos Wright?|Avión a motor/avión|Teléfono|Televisión|Radio
+¿Quién formuló la teoría de la relatividad?|Albert Einstein/Einstein|Isaac Newton|Galileo Galilei|Nikola Tesla
+¿Quién descubrió la penicilina en 1928?|Alexander Fleming/Fleming|Louis Pasteur|Marie Curie|Charles Darwin
+¿Qué científica recibió premios Nobel en Física y Química?|Marie Curie/Curie|Rosalind Franklin|Ada Lovelace|Jane Goodall
+¿Qué significa la primera W de WWW en inglés?|World|Web|Wide|Wireless
+¿Cuántos bits forman un byte estándar?|Ocho/8|Dos|Cuatro|Dieciséis
+¿Qué dispositivo sirve para pasar documentos de papel a formato digital?|Escáner|Bocina|Teclado|Proyector
+¿Qué signo abre una pregunta escrita en español?|Interrogación de apertura|Interrogación de cierre|Admiración de apertura|Comillas
+¿Cuál es el plural correcto de «lápiz»?|Lápices|Lápizes|Lápizs|Lápiz
+¿Qué palabra significa lo contrario de «generoso»?|Tacaño|Amable|Atento|Solidario
+¿Cuál de estas palabras es esdrújula?|Música|Papel|Mesa|Reloj
+¿Qué palabra está bien escrita?|Zanahoria|Sanahoria|Zanaoria|Zahanoria
+¿Cómo se llama el texto que cuenta la vida de quien lo escribe?|Autobiografía|Fábula|Receta|Noticia
+¿Cuántas vocales tiene el alfabeto español?|Cinco/5|Cuatro|Seis|Siete
+¿Cuál de estos es un idioma oficial de Brasil?|Portugués|Español|Francés|Italiano

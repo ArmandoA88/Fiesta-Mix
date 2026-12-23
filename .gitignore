@@ -1,0 +1,27 @@
+# Local signing material
+.firma-fiesta/
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.key
+*.pem
+*.pk8
+*.idsig
+password
+.env
+.env.*
+local.properties
+
+# SDK, temporary outputs and local test captures
+/build/
+**/build/
+/scratch/
+/sdk/
+node_modules/
+.gradle/
+*.class
+*.log
+__pycache__/
+.idea/
+.DS_Store

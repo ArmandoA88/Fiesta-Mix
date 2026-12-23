@@ -1,0 +1,7 @@
+Twemoji © Twitter, Inc. and other contributors.
+https://github.com/jdecked/twemoji
+The graphics are licensed under CC BY 4.0
+https://creativecommons.org/licenses/by/4.0/
+Original SVG pictograms redistributed in optimized form from @twemoji/svg 15.0.0 (Samuel Kopp).
+The emoji sequences, rules, questions, layout, scoring and interface in this app are independent works.
+

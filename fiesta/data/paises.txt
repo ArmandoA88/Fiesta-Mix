@@ -1,0 +1,127 @@
+MX|México|Ciudad de México/CDMX|Tengo el Popocatépetl, Chichén Itzá y la cuna del mariachi.
+US|Estados Unidos/Estados Unidos de América/USA|Washington D. C./Washington/Washington DC|De la Estatua de la Libertad al Gran Cañón, tengo 50 estados.
+CA|Canadá|Ottawa|Mi bandera luce una hoja de arce. Hablo inglés y francés.
+GT|Guatemala|Ciudad de Guatemala/Guatemala|Mi moneda se llama quetzal y en mi selva está Tikal.
+BZ|Belice|Belmopán|Mi idioma oficial es el inglés y hago frontera con Quintana Roo.
+HN|Honduras|Tegucigalpa|Mi moneda es el lempira y conservo las ruinas mayas de Copán.
+SV|El Salvador|San Salvador|Soy el país más pequeño del istmo centroamericano y soy famoso por las pupusas.
+NI|Nicaragua|Managua|Tengo la isla de Ometepe y el lago Cocibolca.
+CR|Costa Rica|San José|Me conocen por decir «pura vida» y por el volcán Arenal.
+PA|Panamá|Ciudad de Panamá/Panamá|Un canal interoceánico atraviesa mi territorio y tengo un sombrero famoso por mi nombre.
+CU|Cuba|La Habana|En mi malecón suenan el son y la salsa. Aquí nació José Martí.
+DO|República Dominicana/Dominicana|Santo Domingo|Comparto isla con Haití y tengo las playas de Punta Cana.
+HT|Haití|Puerto Príncipe|Ocupo la parte occidental de La Española y hablo criollo haitiano.
+JM|Jamaica|Kingston|Soy una isla caribeña, cuna del reggae y de Bob Marley.
+BS|Bahamas/Las Bahamas|Nasáu/Nassau|Mi archipiélago al sureste de Florida incluye las islas de Exuma.
+BB|Barbados|Bridgetown|Rihanna nació en esta isla que lleva un tridente en su bandera.
+TT|Trinidad y Tobago|Puerto España|Mis dos islas principales están frente a Venezuela. Aquí nació el calipso.
+CO|Colombia|Bogotá|Aquí nacieron Gabriel García Márquez y la cumbia. Tengo costas sobre el Pacífico y el Caribe.
+VE|Venezuela|Caracas|El Salto Ángel cae en mi Parque Nacional Canaima.
+EC|Ecuador|Quito|Tengo las islas Galápagos y llevo el nombre de una línea imaginaria.
+PE|Perú|Lima|En mis Andes se encuentra Machu Picchu y en mi costa, las líneas de Nazca.
+BO|Bolivia|Sucre|En mis alturas se extiende el salar de Uyuni. Comparto el Titicaca con Perú.
+CL|Chile|Santiago/Santiago de Chile|Soy largo y angosto, hogar del desierto de Atacama y la isla de Pascua.
+AR|Argentina|Buenos Aires|Aquí están el Aconcagua, la Bombonera y el glaciar Perito Moreno.
+UY|Uruguay|Montevideo|Tengo las playas de Punta del Este y organicé el primer Mundial de futbol.
+PY|Paraguay|Asunción|No tengo costa marítima y mis idiomas oficiales incluyen el guaraní.
+BR|Brasil|Brasilia|Aquí se habla portugués, se baila samba y se visita el Pan de Azúcar de Río.
+GY|Guyana|Georgetown|Estoy en Sudamérica, hablo inglés y tengo las cataratas Kaieteur.
+SR|Surinam/Suriname|Paramaribo|Soy el país soberano más pequeño de Sudamérica y mi idioma oficial es el neerlandés.
+IS|Islandia|Reikiavik/Reykjavik|Soy una isla del Atlántico Norte con géiseres y una famosa Laguna Azul.
+IE|Irlanda|Dublín|Me llaman la Isla Esmeralda y tengo los acantilados de Moher.
+GB|Reino Unido/Gran Bretaña|Londres|Agrupo a Inglaterra, Escocia, Gales e Irlanda del Norte.
+PT|Portugal|Lisboa|Aquí se oye fado y se comen pasteles de nata en Belém.
+ES|España|Madrid|Mis ciudades incluyen Barcelona y Sevilla. Tengo la Alhambra.
+FR|Francia|París|En mi territorio están la Torre Eiffel y el palacio de Versalles.
+BE|Bélgica|Bruselas|Soy famoso por los waffles, los chocolates y el Atomium.
+NL|Países Bajos/Holanda|Ámsterdam|Me reconocen por los tulipanes, los molinos y los canales de Ámsterdam.
+LU|Luxemburgo|Luxemburgo|Soy un gran ducado entre Bélgica, Francia y Alemania.
+DE|Alemania|Berlín|Soy la tierra de Baviera, el Oktoberfest de Múnich y la Puerta de Brandeburgo.
+CH|Suiza|Berna|Famosos relojes, fondue y una cruz blanca en bandera cuadrada.
+IT|Italia|Roma|Mi silueta recuerda una bota y tengo una torre inclinada en Pisa.
+AT|Austria|Viena|Aquí nació Mozart, en Salzburgo. Mis palacios están cerca del Danubio.
+DK|Dinamarca|Copenhague|Soy la tierra de Hans Christian Andersen y los ladrillos de LEGO.
+SE|Suecia|Estocolmo|Aquí nació ABBA y mi bandera tiene una cruz amarilla sobre azul.
+NO|Noruega|Oslo|Mis fiordos se asoman al Atlántico y aquí se entrega el Nobel de la Paz.
+FI|Finlandia|Helsinki|Me dicen la tierra de los mil lagos. En mi Laponia está Rovaniemi.
+PL|Polonia|Varsovia|Soy la tierra de Chopin y de la histórica ciudad de Cracovia.
+CZ|Chequia/República Checa|Praga|Mi capital tiene el puente de Carlos y un reloj astronómico medieval.
+SK|Eslovaquia|Bratislava|Comparto los montes Tatras con Polonia y mi capital está a orillas del Danubio.
+HU|Hungría|Budapest|Buda y Pest forman mi capital. Mi cocina usa mucha paprika.
+RO|Rumania/Rumanía|Bucarest|Los Cárpatos cruzan mi región de Transilvania.
+BG|Bulgaria|Sofía|Tengo un Valle de las Rosas y costa en el mar Negro al sur de Rumania.
+GR|Grecia|Atenas|Soy cuna de los antiguos Juegos Olímpicos y hogar de Santorini.
+HR|Croacia|Zagreb|Mis costas en el Adriático incluyen la ciudad amurallada de Dubrovnik.
+SI|Eslovenia|Liubliana/Ljubljana|En mi lago Bled hay una pequeña isla con una iglesia.
+RS|Serbia|Belgrado|Soy la tierra natal de Novak Djokovic y mi capital une el Danubio y el Sava.
+AL|Albania|Tirana|Mi bandera es roja con un águila negra de dos cabezas.
+BA|Bosnia y Herzegovina/Bosnia|Sarajevo|Tengo el puente de Mostar y fui sede de los Juegos de Invierno de 1984.
+MT|Malta|La Valeta|Soy un pequeño archipiélago al sur de Sicilia con las islas Gozo y Comino.
+EE|Estonia|Tallin/Tallinn|Soy la más septentrional de las tres repúblicas bálticas.
+LV|Letonia|Riga|Estoy entre Estonia y Lituania, con costa en el Báltico.
+LT|Lituania|Vilna/Vilnius|Soy la mayor de las tres repúblicas bálticas y me apasiona el basquetbol.
+UA|Ucrania|Kiev/Kyiv|Mi bandera es azul y amarilla. El río Dniéper cruza mi capital.
+MD|Moldavia/Moldova|Chisináu/Chisinau|Estoy entre Rumania y Ucrania y mi capital es Chisináu.
+TR|Turquía|Ankara|Estambul está entre dos continentes y en Capadocia se ven globos de colores.
+GE|Georgia|Tiflis/Tbilisi|Estoy en el Cáucaso y mi bandera muestra cinco cruces rojas.
+AM|Armenia|Ereván|Mi capital es Ereván y en mi territorio se encuentra el lago Seván.
+AZ|Azerbaiyán|Bakú|Mis Torres de la Llama miran al mar Caspio.
+RU|Rusia|Moscú|Soy el país más grande del mundo y tengo la catedral de San Basilio.
+MA|Marruecos|Rabat|Aquí están Marrakech, Casablanca y la ciudad azul de Chefchaouen.
+DZ|Argelia|Argel|Soy el país más extenso de África y limito con Marruecos.
+TN|Túnez|Túnez|Conservo las ruinas de la antigua Cartago en el norte de África.
+LY|Libia|Trípoli|Estoy entre Egipto y Túnez, con las ruinas romanas de Leptis Magna.
+EG|Egipto|El Cairo|Tengo las pirámides de Guiza y la Gran Esfinge junto al Nilo.
+SD|Sudán|Jartum|En mi capital se unen el Nilo Azul y el Nilo Blanco.
+ET|Etiopía|Adís Abeba|Aquí está Lalibela y en mi lago Tana nace el Nilo Azul.
+KE|Kenia/Kenya|Nairobi|Mi reserva Masái Mara es famosa por la migración de ñus.
+TZ|Tanzania|Dodoma|Mi punto más alto es el Kilimanjaro y tengo las islas de Zanzíbar.
+UG|Uganda|Kampala|Tengo el bosque de Bwindi, con gorilas de montaña, y mi capital es Kampala.
+RW|Ruanda/Rwanda|Kigali|Me llaman el país de las mil colinas y mi capital es Kigali.
+NG|Nigeria|Abuya/Abuja|Soy el país más poblado de África y mi cine se conoce como Nollywood.
+GH|Ghana|Acra/Accra|Antes me llamaban Costa de Oro. Mi bandera tiene una estrella negra.
+SN|Senegal|Dakar|Mi capital dio nombre a un famoso rally que partía de París.
+CM|Camerún|Yaundé|A mi selección de futbol la llaman los Leones Indomables.
+AO|Angola|Luanda|Soy de habla portuguesa y mi capital, Luanda, está en la costa atlántica de África.
+MZ|Mozambique|Maputo|Doy nombre al canal entre Madagascar y el continente africano.
+MG|Madagascar|Antananarivo|Soy una enorme isla africana, tierra de lémures y baobabs.
+NA|Namibia|Windhoek|Mis dunas del Namib llegan al océano Atlántico.
+BW|Botsuana/Botswana|Gaborone|En el sur de África albergo el gran delta interior del Okavango.
+ZW|Zimbabue/Zimbabwe|Harare|Comparto las cataratas Victoria con Zambia y mi capital es Harare.
+ZM|Zambia|Lusaka|Mi capital es Lusaka y comparto las cataratas Victoria con Zimbabue.
+ZA|Sudáfrica|Pretoria|Soy la patria de Nelson Mandela y en Ciudad del Cabo tengo la Montaña de la Mesa.
+AE|Emiratos Árabes Unidos/Emiratos Árabes|Abu Dabi/Abu Dhabi|Entre mis siete emiratos se encuentran Dubái y Abu Dabi.
+SA|Arabia Saudita/Arabia Saudí|Riad|En mi territorio se encuentran La Meca y Medina.
+QA|Catar/Qatar|Doha|Soy una península del golfo Pérsico que organizó el Mundial de 2022.
+JO|Jordania|Amán|Tengo la antigua ciudad de Petra, tallada en piedra rosada.
+LB|Líbano|Beirut|Un cedro verde adorna mi bandera y mi capital está en el Mediterráneo.
+IQ|Irak/Iraq|Bagdad|En mi territorio se encuentran las ruinas de Babilonia y el río Tigris.
+IR|Irán|Teherán|Conservó mi historia la antigua Persépolis. Antes me llamaban Persia.
+OM|Omán|Mascate|Estoy en el sureste de la península arábiga y tengo una capital llamada Mascate.
+KZ|Kazajistán|Astaná/Astana|Soy el país sin salida al océano más grande del mundo y tengo el cosmódromo de Baikonur.
+UZ|Uzbekistán|Taskent/Tashkent|En la Ruta de la Seda, mis ciudades incluyen Samarcanda y Bujará.
+IN|India|Nueva Delhi|En Agra tengo el Taj Mahal y en Bombay se hace cine de Bollywood.
+PK|Pakistán|Islamabad|El río Indo me atraviesa y entre mis ciudades están Karachi y Lahore.
+NP|Nepal|Katmandú|Mi bandera tiene dos triángulos y comparto la cima del Everest con China.
+BT|Bután|Timbu/Thimphu|Mi bandera luce un dragón blanco y mido la felicidad nacional bruta.
+BD|Bangladés/Bangladesh|Daca/Dhaka|Mi bandera tiene un disco rojo sobre verde y mi capital es Daca.
+LK|Sri Lanka|Sri Jayawardenapura Kotte|Soy la isla al sur de India antes conocida como Ceilán.
+MV|Maldivas|Malé|Soy un país de atolones en el océano Índico cuya capital es Malé.
+CN|China|Pekín/Beijing|Soy el hogar de los pandas gigantes y de la Gran Muralla.
+MN|Mongolia|Ulán Bator|Estoy entre China y Rusia y soy la tierra de Gengis Kan.
+JP|Japón|Tokio|En mis islas se alza el monte Fuji y en primavera florecen los cerezos.
+KR|Corea del Sur/Corea del sur|Seúl|Aquí surgieron el K-pop y el fenómeno de los dramas coreanos de Seúl.
+TH|Tailandia|Bangkok|Me llamaban Siam y tengo las playas de Phuket.
+VN|Vietnam|Hanói|A mi bahía de Ha Long se suman la sopa pho y los sombreros cónicos.
+KH|Camboya|Nom Pen/Phnom Penh|El templo de Angkor Wat aparece en mi bandera.
+LA|Laos|Vientián|Soy el único país del sudeste asiático sin salida al mar.
+MY|Malasia|Kuala Lumpur|Las Torres Petronas dominan el horizonte de mi capital.
+SG|Singapur|Singapur|Soy una ciudad-Estado asiática con una estatua mitad león, mitad pez.
+ID|Indonesia|Yakarta|Mis islas incluyen Java, Bali y Komodo.
+PH|Filipinas|Manila|Soy un archipiélago asiático con islas como Luzón y Mindanao.
+AU|Australia|Canberra|En mi territorio viven canguros y koalas. Tengo la Gran Barrera de Coral.
+NZ|Nueva Zelanda|Wellington|Soy hogar del kiwi, el pueblo maorí y los All Blacks.
+FJ|Fiyi/Fiji|Suva|Mis islas más grandes del Pacífico Sur se llaman Viti Levu y Vanua Levu.
+PG|Papúa Nueva Guinea|Puerto Moresby/Port Moresby|Ocupo la mitad oriental de la isla de Nueva Guinea.
+WS|Samoa|Apia|Mi capital es Apia y mis islas principales son Upolu y Savai’i.
+TO|Tonga|Nukualofa|Soy un reino de la Polinesia con capital en Nukualofa.

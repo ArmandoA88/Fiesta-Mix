@@ -1,0 +1,200 @@
+Cebollitas|Rábanos|Frijoles
+Mantequilla|Sal|Salsa inglesa
+Audífonos|Lentes|Paraguas
+Palanqueta|Helado|Buñuelo
+Agua|Sal|Papel picado
+Mascota|Peinado|Tarea
+Radio|Pilas|Extensión
+Leche|Jugo|Té
+Melón|Pepino|Guayaba
+Cocina|Cajón|Mochila
+Sandalias|Sombrilla|Hielera
+Melón|Manzana|Durazno
+Agua|Helado|Hot dog
+Comino|Aceite|Pimienta
+Lasaña|Pizza|Lentejas
+Regla|Tijeras|Pegamento
+Bailar|Rezar|Jugar cartas
+Queso|Mantequilla|Jugo
+Acordeón|Flauta|Arpa
+Gorritos|Payaso|Helado
+Paraguas|Discos|Herramientas
+Luces|Tarjetas|Dulces
+Aplaudir|Grabar|Silbar
+Triciclo|Carriola|Maleta
+Jarra|Mantel|Salero
+Ensalada|Sopa|Burritos
+Tender cama|Doblar ropa|Sacudir
+Pato|Cabra|Borrego
+Tienda de ropa|Estadio|Frutería
+Peine|Libro|Almohada
+Timbre|Licuadora|Claxon
+Aceitunas|Chicharrón|Semillas
+Florero|Espejo|Maceta
+Alambre|Picadillo|Tinga
+Reloj|Bolsa|Cuadro
+Cuernito|Dona|Telera
+Aguacate|Frijoles|Huevo
+Piloto|Chef|Soldado
+Cera|Queso|Crayón
+Hámster|Conejo|Tortuga
+Estampas|Postales|Mapas
+Azul|Amarillo|Plateado
+Saltar charcos|Mojarme|Cantar
+Insectos|Tormenta|Truenos
+Montaña|Río|Bosque
+Pera|Durazno|Naranja
+Guantes|Gorro|Botas
+Fotógrafo|Arroz|Brindis
+Hielo|Postre|Limón
+Galletas|Té|Atole
+Muñeca|Trompo|Cuerda
+Jabón|Flores|Perfume
+Tostador|Batidora|Cafetera
+Dulce|Frijoles|Piña
+Aló|Habla|Quién
+Golf|Voleibol|Rugby
+Brincar|Bucear|Salpicar
+Sopa de lima|Mole de olla|Caldo de pollo
+Sombrilla|Pelota|Libro
+Pistache|Nuez|Mango
+Tijeras|Termómetro|Gasas
+Museos|Música|Montañas
+Satélite|Lucero|Cometa
+Puerta|Música|Alarma
+Maleta|Candado|Guantes
+Barbacoa|Cabeza|Tripa
+De mango|Macha|De cacahuate
+Libreta|Postal|Folleto
+Tribunal|Teatro|Museo
+Humo|Viento|Chile
+Bien|Eso|Grande
+Guantes|Playera|Bufanda
+Jalapeño|Frijoles|Pepinillos
+Leer|Rezar|Meditar
+Lasaña|Burrito|Sincronizada
+Cerdito|Ratón|Pato
+Cantar|Silbar|Pensar
+Acordeón|Arpa|Maracas
+Espinaca|Acelga|Brócoli
+Despensa|Baúl|Caja
+Salvavidas|Balón de playa|Balsa
+Panqueques|Chilaquiles|Avena
+Rinoceronte|Tigre|Cebra
+Cubeta|Esponja|Plumero
+Cuadro|Cortina|Tapete
+Campana|Corona|Copo de nieve
+Toalla|Gorra|Reloj
+Verduras|Pollo|Dumplings
+Bailarines|Caballos|Confeti
+Ate|Jamoncillo|Gloria
+Tijeras|Tarjeta|Caja
+Mérida|Puebla|Zacatecas
+Zanahoria|Limón|Café
+Recibos|Fotos|Cupones
+Calor|Ruido|Aburrimiento
+Silbato|Claxon|Sirena
+Pambazos|Flautas|Sopes
+Fotos|Monedas|Recetas
+Rallador|Tijeras|Pelador
+Pepinillos|Mostaza|Cebolla
+Aguacate|Chicharrón|Tostadas
+Tacos|Helados|Aguacates
+Almendras|Manzana|Perejil
+Estrella|Flor|Trenza
+Durazno|Kiwi|Manzana
+Tinga|Chorizo|Papas
+Canela|Crema batida|Nueces
+Pimienta|Comino|Cacahuate
+Papel|Mandil|Mostrador
+Kiwi|Uva|Higo
+Director|Premios|Año
+Estornudo|Viento|Abrazo
+Platos|Queso|Sillas
+Cama|Hamaca|Maleta
+Llaves|Luces|Marioneta
+Bombón|Rey|Cielo
+Lluvia|Topes|Claxon
+Estatura|Pasatiempos|Mascotas
+Aire|Botanas|Cargador
+Zapatos|Papeles|Mochilas
+Garza|Cotorro|Camarón
+Guitarra|Trompeta|Flauta
+Cuadros|Laberinto|Tiro al blanco
+Servilleta|Bolsa|Pañuelo
+Campana|Luz|Palmada
+Pinzas|Cuerda|Cajas
+Patio|Escaleras|Cocina
+Casa|Triángulo|Gota
+Libreta|Llavero|Gorra
+Edad|Votación|Carrera
+Tijeras|Acuarelas|Compás
+Se mojó|No tuve luz|La perdí
+Palomitas|Jugo|Pan
+Historia|Civismo|Español
+Pájaro|Flor|Nube
+Regla|Calculadora|Corrector
+Dibujo|Página|Pregunta
+Sobre|Sombrero|Corazón
+Sombrilla|Botana|Banco
+Himno|Foto|Despedida
+Luces|Limpiadores|Cinturones
+Revista|Cable|Pañuelos
+Tengo calor|Me aburro|Tengo sueño
+Puentes|Molinos|Árboles
+Seguro|Licencia|Acta de nacimiento
+Secadora|Libros|Almohada
+Gorra|Postal|Pulsera
+Museo|Mirador|Panteón
+Cuerda|Sartén|Mapa
+Piedras|Troncos|Peces
+Acondicionador|Cepillo|Gorro
+Chicle|Pluma|Botón
+Violeta|Cuna de Moisés|Lavanda
+Pluma|Aretes|Llaves
+Galletas|Harina|Avena
+Libro|Tabla|Taza
+Radio|Báscula|Timbre
+Recibo|Calendario|Receta
+Cortinas|Clóset|Libros
+Viento|Gato|Falla
+Gallina|Gorrión|Pingüino
+Erizo|Pez|Conejo
+Zorro|Coyote|Grillo
+Palo|Piedra|Calcetín
+Hambre|Trueno|Música
+Teclado|Ventana|Mochila
+Vaca|Hiena|Guepardo
+Puma|Ratón|Gacela
+Pepino|Manzana|Brócoli
+Piedritas|Plantas|Lámpara
+Reunión|Atardecer|Partido
+Noticias|Videos|Audios
+Prisa|Ruido|Vergüenza
+Fecha|Pregunta|Teléfono
+Esperar|Mover antenas|Usar datos
+Precio|Placa|Teléfono
+Timbre|Discusión|Estudio
+Escalera|Cocina|Cochera
+Libros|Juegos|Pódcast
+Privacidad|Error|Recuerdo triste
+Karaoke|Rifa|Desfile
+Corre|Brinca|Atrás
+Juguetes|Galletas|Monedas
+Cojines|Velas|Cuadro
+Saltar|Parpadear|Bailar
+Cereza|Durazno|Mango
+Sombrero|Guantes|Linterna
+Cantar|Aplaudir|Repartir platos
+Velas|Monedas|Barrer
+Cortarla|Pintarla|Forrarla
+Cinturón|Toalla|Bandera
+Pósteres|Pintura|Silbatos
+Fuera de lugar|Tiro de esquina|Saque de banda
+Béisbol|Hockey|Rugby
+Saltar|Pintarse|Rezar
+Pañuelo|Moneda|Cuerda
+Cantar|Pintar|Malabares
+Risas|Lluvia|Pasos
+Plátano|Escoba|Lápiz
+Tengo sueño|Voy al baño|Estoy comiendo
