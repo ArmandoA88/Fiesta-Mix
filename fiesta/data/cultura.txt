@@ -10,20 +10,20 @@
 ¿Qué animal terrestre destaca por ser el más alto?|Jirafa|Elefante|Avestruz|Camello
 ¿Cuántos corazones tiene un pulpo?|Tres/3|Uno|Dos|Cuatro
 ¿Qué mamífero puede volar batiendo sus propias alas?|Murciélago|Ardilla voladora|Colibrí|Ornitorrinco
-¿Cuál de estas aves es incapaz de volar?|Pingüino|Águila|Loro|Paloma
+¿Qué ave blanca y negra no vuela y nada con aletas?|Pingüino|Águila|Loro|Paloma
 ¿Qué felino suele tener una gran melena en el macho adulto?|León|Jaguar|Tigre|Lince
 ¿Qué insecto produce miel y vive en colmenas?|Abeja|Grillo|Escarabajo|Mariposa
-¿Cuál de estos animales pasa por una fase de renacuajo?|Rana|Iguana|Sardina|Medusa
+¿Qué anfibio saltarín que croa comienza como renacuajo?|Rana|Iguana|Sardina|Medusa
 ¿Qué animal marino tiene forma de estrella y puede regenerar brazos?|Estrella de mar|Pez globo|Caballito de mar|Tortuga
-¿Cuál de estos animales es un reptil?|Cocodrilo|Salamandra|Sapo|Delfín
+¿Qué gran reptil de mandíbulas poderosas vive en el Nilo?|Cocodrilo|Salamandra|Sapo|Delfín
 ¿Qué animal lleva un caparazón y puede vivir más de cien años?|Tortuga gigante|Cangrejo de río|Caracol de jardín|Escarabajo
 ¿Qué animal es famoso por cambiar de color y mover sus ojos por separado?|Camaleón|Cebra|Gorila|Ajolote
-¿Cuál de estos animales es un mamífero que pone huevos?|Ornitorrinco|Koala|Perezoso|Panda
+¿Qué mamífero con pico de pato pone huevos?|Ornitorrinco|Koala|Perezoso|Panda
 ¿Qué comen principalmente los pandas gigantes?|Bambú|Eucalipto|Manzanas|Insectos
 ¿Qué parte de la planta absorbe la mayor parte del agua del suelo?|Raíz|Flor|Fruto|Hoja
 ¿Qué sustancia da el color verde a muchas hojas?|Clorofila|Melanina|Calcio|Hemoglobina
 ¿Cómo se llama el paso de líquido a gas en la superficie del agua?|Evaporación|Congelación|Condensación|Fusión
-¿A qué temperatura hierve el agua pura al nivel del mar?|100 °C/cien grados|50 °C|80 °C|120 °C
+¿A cuántos grados Celsius hierve el agua pura al nivel del mar?|100 °C/cien grados/100/100 grados/cien|50 °C|80 °C|120 °C
 ¿Cómo se llama el agua en estado sólido?|Hielo|Vapor|Niebla|Rocío
 ¿Qué metal es líquido a temperatura ambiente de 20 °C?|Mercurio|Cobre|Estaño|Plata
 ¿Cuál es el símbolo químico del oro?|Au|Ag|O|Fe
@@ -32,7 +32,7 @@
 ¿Qué gas es el más abundante en nuestra atmósfera?|Nitrógeno|Oxígeno|Hidrógeno|Argón
 ¿Qué partícula del átomo tiene carga negativa?|Electrón|Neutrón|Protón|Fotón
 ¿Qué fuerza nos mantiene sobre el suelo?|Gravedad|Fricción|Magnetismo|Tensión
-¿Qué viaja más rápido en el aire?|La luz|El sonido|El viento|Un avión comercial
+¿Qué viaja por el aire a casi 300 mil km por segundo?|La luz|El sonido|El viento|Un avión comercial
 ¿Qué instrumento mide la temperatura?|Termómetro|Barómetro|Telescopio|Cronómetro
 ¿Qué instrumento se usa para medir la presión atmosférica?|Barómetro|Microscopio|Anemómetro|Brújula
 ¿En qué unidad se mide la corriente eléctrica?|Amperio|Voltio|Metro|Julio
@@ -42,7 +42,7 @@
 ¿Qué planeta destaca por su gran sistema de anillos visibles con un telescopio pequeño?|Saturno|Marte|Venus|Mercurio
 ¿Cuánto tarda aproximadamente la Tierra en dar una vuelta al Sol?|Un año/365 días|Un día|Un mes|Una semana
 ¿Qué fenómeno ocurre cuando la Luna se interpone entre el Sol y la Tierra y tapa el Sol?|Eclipse solar|Eclipse lunar|Equinoccio|Solsticio
-¿Qué astro es una estrella?|Sol|Luna|Marte|Saturno
+¿Cuál es la estrella más cercana a la Tierra?|Sol|Luna|Marte|Saturno
 ¿En qué dirección sale el Sol en los equinoccios?|Este/oriente|Oeste|Norte|Sur
 ¿Qué órgano usamos principalmente para pensar?|Cerebro|Hígado|Riñón|Páncreas
 ¿Cuál es el órgano más grande del cuerpo humano por superficie externa?|Piel|Corazón|Ojo|Estómago
@@ -63,7 +63,7 @@
 ¿Cuántas caras tiene un cubo?|Seis/6|Cuatro|Ocho|Doce
 ¿Cuál es la raíz cuadrada positiva de 144?|12/doce|11|14|16
 ¿Cuánto es el 25 % de 200?|50/cincuenta|25|75|100
-¿Cuál de estos números es primo?|17/diecisiete|21|25|27
+¿Qué número primo hay entre 16 y 18?|17/diecisiete|21|25|27
 ¿Cuál es el siguiente número de la serie 2, 4, 8, 16… si se duplica cada vez?|32|18|24|64
 ¿Qué fracción equivale al 50 %?|Un medio/la mitad|Un tercio|Un cuarto|Dos tercios
 ¿Cómo se llama un triángulo de tres lados iguales?|Equilátero|Isósceles no equilátero|Escaleno|Rectángulo
@@ -105,7 +105,7 @@
 ¿Qué ingrediente le da a la cochinita pibil su tono rojizo?|Semillas de achiote/achiote|Jamaica|Fresa|Betabel
 ¿Cuál es la base de la nogada tradicional poblana?|Nuez de Castilla/nuez|Coco|Piña|Durazno
 ¿Qué chile seco se obtiene al ahumar y secar un jalapeño?|Chipotle|Ancho|Pasilla|Guajillo
-¿Cuál de estos platillos es típico de Yucatán?|Cochinita pibil|Cabrito al pastor|Torta ahogada|Machaca
+¿Qué platillo yucateco lleva cerdo con achiote envuelto en hoja de plátano?|Cochinita pibil|Cabrito al pastor|Torta ahogada|Machaca
 ¿Qué flor anaranjada se usa mucho en el Día de Muertos?|Cempasúchil|Tulipán|Girasol|Azucena
 ¿Qué bebida mexicana se elabora con la flor de un hibisco?|Agua de jamaica/jamaica|Horchata|Tepache|Tejuino
 ¿Quién escribió «Don Quijote de la Mancha»?|Miguel de Cervantes/Cervantes|Lope de Vega|Pablo Neruda|Federico García Lorca
@@ -151,8 +151,8 @@
 ¿Qué signo abre una pregunta escrita en español?|Interrogación de apertura|Interrogación de cierre|Admiración de apertura|Comillas
 ¿Cuál es el plural correcto de «lápiz»?|Lápices|Lápizes|Lápizs|Lápiz
 ¿Qué palabra significa lo contrario de «generoso»?|Tacaño|Amable|Atento|Solidario
-¿Cuál de estas palabras es esdrújula?|Música|Papel|Mesa|Reloj
-¿Qué palabra está bien escrita?|Zanahoria|Sanahoria|Zanaoria|Zahanoria
+¿Qué palabra esdrújula nombra el arte de combinar sonidos y silencios?|Música|Papel|Mesa|Reloj
+¿Cómo se escribe el nombre de la raíz naranja que se asocia con los conejos?|Zanahoria|Sanahoria|Zanaoria|Zahanoria
 ¿Cómo se llama el texto que cuenta la vida de quien lo escribe?|Autobiografía|Fábula|Receta|Noticia
 ¿Cuántas vocales tiene el alfabeto español?|Cinco/5|Cuatro|Seis|Siete
-¿Cuál de estos es un idioma oficial de Brasil?|Portugués|Español|Francés|Italiano
+¿Cuál es el idioma oficial de Brasil?|Portugués|Español|Francés|Italiano

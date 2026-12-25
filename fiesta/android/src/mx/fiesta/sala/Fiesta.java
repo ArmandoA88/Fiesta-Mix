@@ -145,7 +145,9 @@ public final class Fiesta extends Activity {
         startup.edit().putBoolean("light",false).putBoolean("pending",false).apply();
         recreate();
     }
-    void lightInput(boolean mic) {
+    private boolean inputEnglish;
+    void lightInput(boolean mic, boolean english) {
+        inputEnglish=english;
         if (mic) listen(13); else keyboardInput(13);
     }
     void stopInput(){reset();}
@@ -194,8 +196,8 @@ public final class Fiesta extends Activity {
     }
     @Override public void onBackPressed() { if(ligero!=null) ligero.back(); else if(ready) js("window.pad && pad('Escape')"); else finish(); }
     private final class Bridge {
-        @JavascriptInterface public void speak(final int id) { runOnUiThread(()->listen(id)); }
-        @JavascriptInterface public void keyboard(final int id) { runOnUiThread(()->keyboardInput(id)); }
+        @JavascriptInterface public void speak(final int id, final String lang) { runOnUiThread(()->{inputEnglish="en-US".equals(lang);listen(id);}); }
+        @JavascriptInterface public void keyboard(final int id, final String lang) { runOnUiThread(()->{inputEnglish="en-US".equals(lang);keyboardInput(id);}); }
         @JavascriptInterface public void cancel() { runOnUiThread(()->reset()); }
         @JavascriptInterface public void exit() { runOnUiThread(()->finish()); }
     }
@@ -206,15 +208,15 @@ public final class Fiesta extends Activity {
         token=id;
         EditText entry=new EditText(this);
         entry.setSingleLine();
-        entry.setHint("Escribe o usa el micrófono del teclado");
+        entry.setHint(inputEnglish?"Type or use the keyboard microphone":"Escribe o usa el micrófono del teclado");
         entry.setImeOptions(EditorInfo.IME_ACTION_DONE | EditorInfo.IME_FLAG_NO_EXTRACT_UI);
         AlertDialog input=new AlertDialog.Builder(this)
-            .setTitle("Fiesta Mix · Teclado de la TV").setView(entry)
-            .setPositiveButton("Revisar", (d,w)->{
+            .setTitle(inputEnglish?"Fiesta Mix · TV keyboard":"Fiesta Mix · Teclado de la TV").setView(entry)
+            .setPositiveButton(inputEnglish?"Review":"Revisar", (d,w)->{
                 String value=entry.getText().toString().trim();
                 done(value,value.isEmpty()?"cancel":"");
             })
-            .setNegativeButton("Cancelar",(d,w)->done("","cancel"))
+            .setNegativeButton(inputEnglish?"Cancel":"Cancelar",(d,w)->done("","cancel"))
             .setOnCancelListener(d->done("","cancel")).create();
         entry.setOnEditorActionListener((v,action,event)->{
             if (action!=EditorInfo.IME_ACTION_DONE) return false;
@@ -228,8 +230,8 @@ public final class Fiesta extends Activity {
     private Intent request() {
         return new Intent(RecognizerIntent.ACTION_RECOGNIZE_SPEECH)
             .putExtra(RecognizerIntent.EXTRA_LANGUAGE_MODEL, RecognizerIntent.LANGUAGE_MODEL_FREE_FORM)
-            .putExtra(RecognizerIntent.EXTRA_LANGUAGE,"es-MX")
-            .putExtra(RecognizerIntent.EXTRA_PROMPT,"Fiesta Mix · Di tu respuesta")
+            .putExtra(RecognizerIntent.EXTRA_LANGUAGE,inputEnglish?"en-US":"es-MX")
+            .putExtra(RecognizerIntent.EXTRA_PROMPT,inputEnglish?"Fiesta Mix · Say your answer":"Fiesta Mix · Di tu respuesta")
             .putExtra(RecognizerIntent.EXTRA_MAX_RESULTS,1)
             .putExtra(RecognizerIntent.EXTRA_CALLING_PACKAGE,getPackageName());
     }

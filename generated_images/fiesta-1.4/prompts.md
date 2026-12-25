@@ -1,0 +1,27 @@
+# Ilustraciones de Fiesta Mix 1.4
+
+Creadas con la herramienta integrada de generación de imágenes, con fondo transparente. La aplicación usa copias WebP de 420 píxeles en `fiesta/web/art/`.
+
+## g7.png
+
+Use case: stylized-concept. Create a single original icon illustration for a family party game. A polished chunky 3D toy render with saturated candy colors and shiny molded plastic, rounded beveled edges, white softbox specular reflections, subtle ambient occlusion and smooth bounce lighting. Clean bold silhouette, friendly and funny, playful arcade emoji aesthetic. Isolate on a genuinely transparent background, RGBA, no solid or checkerboard backdrop. Square canvas, entirely visible with an even thin clear margin on every side. No shadows on the ground, no base, no background props, no text, no digits, no logos or lettering. Subject: A thick colorful prize spinner wheel with eight big alternating magenta, sky blue, teal, and tangerine wedges, a round gold hub embossed with a star and a golden rim with little pearl lights. Red pointer at twelve o'clock. Nearly front-facing, energetic, one distinct object.
+
+## g9.png
+
+Use case: stylized-concept. Create a single original icon illustration for a family party game. A polished chunky 3D toy render with saturated candy colors and shiny molded plastic, rounded beveled edges, white softbox specular reflections, subtle ambient occlusion and smooth bounce lighting. Clean bold silhouette, friendly and funny, playful arcade emoji aesthetic. Isolate on a genuinely transparent background, RGBA, no solid or checkerboard backdrop. Square canvas, entirely visible with an even thin clear margin on every side. No shadows on the ground, no base, no background props, no text, no digits, no logos or lettering. Subject: A large tilted bright turquoise and hot pink karaoke microphone with gleaming gold accents and a puffy silver ball grille. Two floating chunky yellow and pink musical notes next to it, cozy festive family singalong.
+
+## g10.png
+
+Use case: stylized-concept. Create a single original icon illustration for a family party game. A polished chunky 3D toy render with saturated candy colors and shiny molded plastic, rounded beveled edges, white softbox specular reflections, subtle ambient occlusion and smooth bounce lighting. Clean bold silhouette, friendly and funny, playful arcade emoji aesthetic. Isolate on a genuinely transparent background, RGBA, no solid or checkerboard backdrop. Square canvas, entirely visible with an even thin clear margin on every side. No shadows on the ground, no base, no background props, no text, no digits, no logos or lettering. Subject: Big round cheeky yellow emoji face caught blushing with rosy cheeks and an embarrassed grin, with two small cartoon hands pointing at it, one from each side. Tightly grouped and simple.
+
+## g11.png
+
+Use case: stylized-concept. Create a single original icon illustration for a family party game. A polished chunky 3D toy render with saturated candy colors and shiny molded plastic, rounded beveled edges, white softbox specular reflections, subtle ambient occlusion and smooth bounce lighting. Clean bold silhouette, friendly and funny, playful arcade emoji aesthetic. Isolate on a genuinely transparent background, RGBA, no solid or checkerboard backdrop. Square canvas, entirely visible with an even thin clear margin on every side. No shadows on the ground, no base, no background props, no text, no digits, no logos or lettering. Subject: A funny big golden alarm clock with two white feathered cartoon wings on either side as if time is flying away. Two vivid red bells, tilted turquoise clock hands, no clock numerals, glossy white dial.
+
+## g12.png
+
+Use case: stylized-concept. Create a single original icon illustration for a family party game. A polished chunky 3D toy render with saturated candy colors and shiny molded plastic, rounded beveled edges, white softbox specular reflections, subtle ambient occlusion and smooth bounce lighting. Clean bold silhouette, friendly and funny, playful arcade emoji aesthetic. Isolate on a genuinely transparent background, RGBA, no solid or checkerboard backdrop. Square canvas, entirely visible with an even thin clear margin on every side. No shadows on the ground, no base, no background props, no text, no digits, no logos or lettering. Subject: A compact pair of thick rounded bent arrows branching like a Y, one shiny hot pink arrow pointing up left, one vivid aqua blue arrow pointing up right, a gold puffy question mark hovering between the two directions; playful hard choice.
+
+## g13.png
+
+Use case: stylized-concept. Create a single original icon illustration for a family party game. A polished chunky 3D toy render with saturated candy colors and shiny molded plastic, rounded beveled edges, white softbox specular reflections, subtle ambient occlusion and smooth bounce lighting. Clean bold silhouette, friendly and funny, playful arcade emoji aesthetic. Isolate on a genuinely transparent background, RGBA, no solid or checkerboard backdrop. Square canvas, entirely visible with an even thin clear margin on every side. No shadows on the ground, no base, no background props, no text, no digits, no logos or lettering. Subject: A round yellow emoji face with its index finger held vertically against its mouth for shhh, cheeks flushed pink, wide eyes looking to one side, with a tiny shiny red heart padlock to its lower right. A family secret.

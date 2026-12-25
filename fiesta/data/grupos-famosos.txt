@@ -1,0 +1,69 @@
+Baladistas mexicanos|Luis Miguel|José José|Cristian Castro|Emmanuel|Manuel Mijares
+Cantautores mexicanos|Juan Gabriel|Marco Antonio Solís|Joan Sebastian|José Alfredo Jiménez|Armando Manzanero
+Voces de mariachi|Vicente Fernández|Alejandro Fernández|Pepe Aguilar|Antonio Aguilar|Pablo Montero
+Regional mexicano actual|Christian Nodal|Carín León|Peso Pluma|Natanael Cano|Junior H|Gabito Ballesteros
+Pop mexicano|Thalía|Paulina Rubio|Gloria Trevi|Alejandra Guzmán|Fey|Yuri
+Cantautoras de México|Julieta Venegas|Natalia Lafourcade|Lila Downs|Carla Morrison|Ely Guerra
+Cantantes de regional mexicano|Ángela Aguilar|Majo Aguilar|Aída Cuevas|Yuridia|Ana Bárbara
+Intérpretes de rancheras|Chavela Vargas|Lola Beltrán|Lucha Villa|Flor Silvestre|Amalia Mendoza
+Actores y cantantes del cine de oro|Pedro Infante|Jorge Negrete|Javier Solís|Luis Aguilar|Pedro Vargas
+Actrices del cine de oro|Silvia Pinal|María Félix|Dolores del Río|Katy Jurado|Marga López
+Comediantes del cine de oro|Cantinflas|Germán Valdés|Joaquín Pardavé|Antonio Espino|Adalberto Martínez
+Comediantes de televisión mexicana|Roberto Gómez Bolaños|Eugenio Derbez|Jorge Ortiz de Pinedo|Héctor Suárez|Adal Ramones
+Actrices mexicanas de cine|Salma Hayek|Yalitza Aparicio|Eiza González|Adriana Barraza|Marina de Tavira|Ana de la Reguera
+Actores mexicanos de cine|Gael García Bernal|Diego Luna|Demián Bichir|Diego Boneta|Alfonso Herrera
+Directores mexicanos de cine|Guillermo del Toro|Alfonso Cuarón|Alejandro González Iñárritu|Luis Estrada|Carlos Reygadas
+Actrices de telenovelas de México|Verónica Castro|Lucero|Daniela Romo|Victoria Ruffo|Laura León
+Estrellas juveniles de la música y la televisión|Anahí|Danna Paola|Belinda|Dulce María|Maite Perroni
+Pintoras de México|Frida Kahlo|María Izquierdo|Remedios Varo|Leonora Carrington|Lola Cueto
+Muralistas mexicanos|Diego Rivera|David Alfaro Siqueiros|José Clemente Orozco|Rufino Tamayo
+Grabadores mexicanos|José Guadalupe Posada|Leopoldo Méndez|Manuel Manilla|Alfredo Zalce
+Escritores mexicanos|Octavio Paz|Juan Rulfo|Carlos Fuentes|José Emilio Pacheco|Juan José Arreola
+Poetas de habla hispana|Sor Juana Inés de la Cruz|Gabriela Mistral|Alfonsina Storni|Juana de Ibarbourou
+Escritoras de México|Elena Poniatowska|Rosario Castellanos|Elena Garro|Ángeles Mastretta|Laura Esquivel
+Ingenieros mexicanos|Guillermo González Camarena|Javier Barros Sierra|Heberto Castillo|Rodolfo Neri Vela
+Químicos mexicanos|Mario Molina|Luis Ernesto Miramontes|Eusebio Juaristi|Francisco Bolívar Zapata
+Mujeres en el espacio|Katya Echazarreta|Ellen Ochoa|Sally Ride|Mae Jemison|Eileen Collins
+Futbolistas mexicanos|Hugo Sánchez|Javier Hernández|Rafael Márquez|Cuauhtémoc Blanco|Andrés Guardado|Luis Hernández
+Porteros mexicanos|Guillermo Ochoa|Jorge Campos|Oswaldo Sánchez|Jesús Corona|Óscar Pérez|Alfredo Talavera
+Pilotos mexicanos de Fórmula 1|Sergio Pérez|Esteban Gutiérrez|Pedro Rodríguez|Ricardo Rodríguez|Héctor Rebaque
+Campeones mexicanos de boxeo|Saúl Álvarez|Julio César Chávez|Juan Manuel Márquez|Erik Morales|Marco Antonio Barrera
+Velocistas de 400 metros|Ana Guevara|Cathy Freeman|Tonique Williams-Darling|Sanya Richards-Ross|Marie-José Pérec
+Golfistas de la LPGA|Lorena Ochoa|Annika Sörenstam|Karrie Webb|Yani Tseng|Inbee Park
+Clavadistas mexicanas|Paola Espinosa|Alejandra Orozco|Gabriela Agúndez|Tatiana Ortiz|Laura Sánchez
+Lanzadores mexicanos de Grandes Ligas|Fernando Valenzuela|Esteban Loaiza|Ismael Valdez|Joakim Soria|Yovani Gallardo
+Gimnastas mexicanas|Alexa Moreno|Elsa García|Ahtziri Sandoval|Natalia Escalera|Ana Lago
+Cantantes de pop y soul|Michael Jackson|Stevie Wonder|Bruno Mars|Prince|Lionel Richie|Usher
+Pioneros del rock|Elvis Presley|Chuck Berry|Little Richard|Jerry Lee Lewis|Buddy Holly
+Cantautoras de pop estadounidense|Taylor Swift|Billie Eilish|Miley Cyrus|Olivia Rodrigo|Sabrina Carpenter
+Voces del pop y R&B|Beyoncé|Whitney Houston|Mariah Carey|Alicia Keys|Janet Jackson
+Cantantes de música tejana|Selena Quintanilla|Laura Canales|Shelly Lares|Jennifer Peña|Elida Reyna
+Divas del pop|Lady Gaga|Madonna|Britney Spears|Christina Aguilera|Katy Perry|P!nk
+Cantantes y actrices estadounidenses|Ariana Grande|Jennifer Lopez|Selena Gomez|Demi Lovato|Hilary Duff|Hailee Steinfeld
+Cantantes de country|Dolly Parton|Reba McEntire|Loretta Lynn|Patsy Cline|Tammy Wynette
+Cantantes de jazz y swing|Frank Sinatra|Dean Martin|Tony Bennett|Bing Crosby|Nat King Cole
+Trompetistas de jazz|Louis Armstrong|Miles Davis|Dizzy Gillespie|Chet Baker|Wynton Marsalis
+Estrellas de acción de Hollywood|Will Smith|Tom Cruise|Dwayne Johnson|Bruce Willis|Vin Diesel|Keanu Reeves
+Ganadores del Óscar de actuación|Tom Hanks|Leonardo DiCaprio|Morgan Freeman|Denzel Washington|Al Pacino|Robert De Niro
+Actores de sagas de Hollywood|Robert Downey Jr.|Johnny Depp|Harrison Ford|Chris Evans|Matt Damon
+Comediantes de Hollywood|Robin Williams|Adam Sandler|Jack Black|Jim Carrey|Ben Stiller|Eddie Murphy
+Actrices ganadoras del Óscar|Meryl Streep|Julia Roberts|Sandra Bullock|Anne Hathaway|Nicole Kidman|Jodie Foster
+Actrices jóvenes de Hollywood|Zendaya|Jenna Ortega|Sydney Sweeney|Florence Pugh|Anya Taylor-Joy
+Actrices del Hollywood clásico|Marilyn Monroe|Grace Kelly|Elizabeth Taylor|Rita Hayworth|Ava Gardner
+Directores de cine de ciencia ficción|Steven Spielberg|George Lucas|James Cameron|Ridley Scott|Robert Zemeckis
+Productores de animación|Walt Disney|Walter Lantz|William Hanna|Joseph Barbera|Max Fleischer
+Presentadoras de televisión estadounidense|Oprah Winfrey|Ellen DeGeneres|Whoopi Goldberg|Rosie O'Donnell|Katie Couric
+Basquetbolistas de la NBA|Michael Jordan|LeBron James|Kobe Bryant|Stephen Curry|Kevin Durant|Shaquille O’Neal|Magic Johnson|Allen Iverson
+Tenistas estadounidenses|Serena Williams|Venus Williams|Lindsay Davenport|Jennifer Capriati|Sloane Stephens|Coco Gauff
+Gimnastas estadounidenses|Simone Biles|Aly Raisman|Gabby Douglas|Sunisa Lee|Shawn Johnson
+Nadadores estadounidenses|Michael Phelps|Ryan Lochte|Mark Spitz|Caeleb Dressel|Matt Biondi
+Golfistas campeones del Masters|Tiger Woods|Phil Mickelson|Jack Nicklaus|Arnold Palmer|Jordan Spieth
+Boxeadores de peso completo|Muhammad Ali|Joe Frazier|Mike Tyson|George Foreman|Evander Holyfield
+Mariscales de campo de la NFL|Tom Brady|Peyton Manning|Joe Montana|Aaron Rodgers|Patrick Mahomes|Drew Brees
+Astronautas del programa Apolo|Neil Armstrong|Buzz Aldrin|Michael Collins|Alan Shepard|Gene Cernan
+Pioneras de la aviación|Amelia Earhart|Bessie Coleman|Harriet Quimby|Jacqueline Cochran|Louise Thaden
+Fundadores de empresas tecnológicas|Steve Jobs|Bill Gates|Mark Zuckerberg|Larry Page|Larry Ellison|Jeff Bezos
+Inventores de la era eléctrica|Thomas Edison|Nikola Tesla|Alexander Graham Bell|George Westinghouse
+Escritores estadounidenses del siglo XIX|Edgar Allan Poe|Mark Twain|Herman Melville|Nathaniel Hawthorne|Washington Irving
+Activistas estadounidenses por los derechos civiles|Rosa Parks|Claudette Colvin|Coretta Scott King|Ella Baker|Fannie Lou Hamer
+Líderes estadounidenses de los derechos civiles|Martin Luther King Jr.|Malcolm X|John Lewis|Ralph Abernathy|Medgar Evers

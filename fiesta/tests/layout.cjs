@@ -24,19 +24,29 @@ try{
    const o=[...scope().querySelectorAll('button,.panel,.prompt,.question,.dialog,.option,.score,.scorebar,.result,.namefield,.artboard,.voiceResult')].filter(x=>x.scrollHeight>x.clientHeight+6||x.scrollWidth>x.clientWidth+6).map(x=>[x.dataset.id||x.className,x.scrollHeight-x.clientHeight,x.scrollWidth-x.clientWidth]);if(o.length)reports.push([name,'desbordamiento',o]);
   }
   check('menu',true);settings();check('settings');info();check('help');close();
-  for(let i=0;i<10;i++){setup(i);check('setup'+i,i===0)}
-  players();check('jugadores');tap('mode1');check('seis');tap('edit1');check('crear');tap('name');check('nombre');close();tap('save');leaderboard();check('ranking');home();
-  for(let c=0;c<9;c++){
+  for(let i=0;i<15;i++){setup(i);check('setup'+i,i===0)}
+  players();check('jugadores');tap('mode1');check('seis');tap('n12');check('doce');tap('edit11');check('crear');tap('name');check('nombre');close();tap('save');leaderboard();check('ranking');home();
+  for(let c=0;c<10;c++){
    p.profiles[1].forEach((x,i)=>x.name='MMMMMMMMMMM'+i);
-   setup(c);newGame();check('pregunta'+c,[0,2,7].includes(c));pause();check('pausa');close();
-   if(c<2){tap('write');check('escribe'+c);close()}
+   setup(c);newGame();check('pregunta'+c);tap('options');check('opciones'+c);tap('options');pause();check('pausa');close();
+   if(!p.match.choices.length){tap('write');check('escribe'+c);close()}
    submit('');check('robo'+c);tap('steal');check('tras robo'+c);
    submit(String(card(p.match).a));check('solucion'+c);
-   p.match=null;
+   finish(p);results();check("resultados"+c);p.match=null;
   }
+  for(const c of [10,11,12,13]){
+   p.match=null;setup(c);newGame();check('reto'+c);
+   if(c!==12){
+    if(c===13)tap('person1');else{partyStep(p.match,'ready');play()}
+    tap('person7');check('votar'+c);tap('done')
+   }else for(let k=0;k<12;k++)tap('vote'+(k%2));
+   check('tanteo'+c);
+  }
+  setup(9);tap('book');check('cancionero');close();
+  p.match=null;setup(7);newGame();tap('spin');tap('spin');check('letras');
   return reports;
  });
  for(const x of report)console.log(...x);
- console.log('Errores',errors)
+ console.log('Errores',errors); if(errors.length||report.some(x=>x.length>2))process.exitCode=1
 }finally{await browser.close()}
 })()

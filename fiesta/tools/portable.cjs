@@ -18,7 +18,7 @@ let main=web('app.js')
  .replace(/src="(emoji\/|art\/a)'\+([^'+]+)\+'(\.webp|\.svg)"/g,(_,folder,idx,ext)=>'src="\'+media[\''+folder+'\'+'+idx+'+\''+ext+'\']+\'"')
  .replace('src="emoji/${code}.svg"','src="${media[\'emoji/\'+code+\'.svg\']}"');
 if(/src="(emoji|art)\//.test(main))throw Error("Sin incorporar "+main.match(/src="(emoji|art)\/.{0,64}/)[0]);
-const js='const media='+JSON.stringify(media)+';\n'+web('icons.js')+web('bank.js')+web('engine.js')+main;
+const js='const media='+JSON.stringify(media)+';\n'+web('icons.js')+web('bank.js')+web('family.js')+web('engine.js')+main;
 const html=web('index.html').replace(/<script src=.+?<\/script>/g,'').replace("script-src 'self'","font-src data:; script-src 'unsafe-inline'").replace('<link rel="stylesheet" href="style.css">',()=>'<style>'+css+'</style>').replace('</body>',()=>'<script>'+js.replace(/<\/script>/g,'<\\/script>')+'</script>\n<!-- '+footer.replace(/--/g,'—')+' -->\n</body>');
 const out=process.env.OUTPUT_DIR||'../entrega';
 fs.mkdirSync(out,{recursive:true});

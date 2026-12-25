@@ -1,0 +1,200 @@
+Leer tu último mensaje en voz alta|Mostrar tu última selfie sin borrar nada|Read your last text aloud|Show your last selfie without deleting anything
+Dar un discurso con hipo|Bailar solo sin música|Give a speech with hiccups|Dance alone without music
+Llamar mamá a tu jefa|Llamar abuela a tu cita|Call your boss Mom|Call your date Grandma
+Tener papel pegado al zapato|Tener espinaca en los dientes|Have toilet paper stuck to your shoe|Have spinach in your teeth
+Cantar en el camión lleno|Pedir aplausos en un restaurante|Sing on a crowded bus|Ask for applause at a restaurant
+Llegar en pijama a una boda|Ir de gala al gimnasio|Wear pajamas to a wedding|Wear formal clothes to the gym
+Que tu risa suene como claxon|Que tus estornudos suenen como trompeta|Laugh like a car horn|Sneeze like a trumpet
+Saludar a quien no te saludaba|Dejar esperando un abrazo|Wave at someone waving past you|Leave someone hanging for a hug
+Tirar el pastel antes de la foto|Apagar las velas con un estornudo|Drop the cake before the photo|Sneeze out the candles
+Que te graben roncando|Que te graben hablando dormido|Be recorded snoring|Be recorded talking in your sleep
+Usar zapatos chillones en la biblioteca|Abrir papas en un examen silencioso|Wear squeaky shoes in the library|Open chips during a silent exam
+Que tu abuela lea tus búsquedas|Que tu jefe vea tus borradores|Let Grandma read your searches|Let your boss see your drafts
+Perder la voz en el karaoke|Olvidar la letra en una serenata|Lose your voice at karaoke|Forget the lyrics during a serenade
+Decir un secreto por altavoz|Mandarlo al grupo equivocado|Tell a secret on speakerphone|Text it to the wrong group
+Llorar en un anuncio de jabón|Reír en una ceremonia solemne|Cry at a soap ad|Laugh at a solemn ceremony
+Que te dediquen una canción en el súper|Recibir flores en medio de una junta|Get a song dedication at the grocery store|Get flowers in a meeting
+Que tu familia narre tu cita|Que tu cita evalúe tu baile|Have your family narrate your date|Have your date rate your dancing
+Tener que explicar un chiste malo|Contarlo tres veces sin una risa|Explain a bad joke|Tell it three times without a laugh
+Olvidar el nombre de tu vecino|Confundir a tu suegro con el jardinero|Forget your neighbor's name|Mistake your father-in-law for the gardener
+Que tu voz salga en la radio al despertar|Que te entrevisten al salir del gimnasio|Go live on radio just as you wake up|Be interviewed after a workout
+Devolver un regalo delante de quien te lo dio|Admitir que lo regalaste a otra persona|Return a gift in front of the giver|Admit you regifted it
+Usar un disfraz de pollo en tu graduación|Dar las gracias imitando a una foca|Wear a chicken suit to graduation|Give thanks like a seal
+Tener arena en los calcetines todo el día|Llevar una etiqueta que raspa toda la noche|Have sand in your socks all day|Wear an itchy tag all night
+Comer tacos con cuchillo y tenedor|Comer espagueti con las manos en una cita|Eat tacos with a knife and fork|Eat spaghetti by hand on a date
+Que se te caiga el celular en la sopa|Que se te caiga la sopa en el pantalón|Drop your phone in soup|Spill soup on your pants
+Discutir con un loro frente a visitas|Perder un debate con un niño|Argue with a parrot in front of guests|Lose a debate to a child
+Que se rompa tu silla al brindar|Que se caiga la mesa al servir|Break your chair during a toast|Collapse the table while serving
+Ir al banco con la cara pintada|Ir al dentista con bigote de leche|Go to the bank in face paint|See the dentist with a milk mustache
+Aplaudir antes de que termine la obra|Seguir sentado cuando todos se levantan|Clap before a play ends|Stay seated when everyone stands
+Hablar con rimas durante una entrevista|Cantar cada respuesta en clase|Rhyme throughout an interview|Sing every answer in class
+Que todos oigan tu estómago en una junta|Que te dé un ataque de hipo en un museo|Have everyone hear your stomach in a meeting|Get loud hiccups in a museum
+Presentar a tu pareja con otro nombre|Despedirte de tu jefe con un beso al aire|Introduce your partner by the wrong name|Blow your boss a goodbye kiss
+Entrar tarde a una clase llena|Llegar dos horas antes a una casa ajena|Walk into a crowded class late|Arrive two hours early at someone's house
+Desfilar con los zapatos al revés|Posar con el pantalón al revés|Walk a runway in swapped shoes|Pose with your pants on backward
+Que tu perro te arrastre en el parque|Que tu gato te ignore en un concurso|Get dragged through the park by your dog|Be ignored by your cat in a contest
+Bailar el vals con una escoba|Cantarle al centro de mesa|Waltz with a broom|Serenade the centerpiece
+Pedir prestado para pagar la primera cita|Que llegue tu mamá a pagarla|Borrow money to pay for a first date|Have your mom show up to pay
+Quedarte en blanco al presentarte|Hablar diez minutos con el micrófono apagado|Forget your name during introductions|Talk for ten minutes on mute
+Tener un gallo en vez de timbre|Tener una alarma que grite tu apodo|Have a rooster for a doorbell|Have an alarm yell your nickname
+Que la piñata no se rompa contigo|Romperla antes de que jueguen los niños|Fail to break the piñata|Break it before the kids get a turn
+Dormirte en el cumpleaños de tu abuela|Roncar en el recital de tu primo|Fall asleep at Grandma's birthday|Snore at your cousin's recital
+Que tu peinado lo decida tu sobrino|Que tu vestuario lo decida tu abuelo|Let your nephew style your hair|Let Grandpa pick your outfit
+Hacer una mueca en la foto de la boda|Salir bostezando en la foto del diploma|Grimace in the wedding photo|Yawn in your graduation photo
+Presentarte con una capa de superhéroe|Usar corona en el transporte público|Introduce yourself in a superhero cape|Wear a crown on public transit
+Pedir una mesa para uno en San Valentín|Cenar con una pareja que discute|Ask for a table for one on Valentine's Day|Eat with a couple who keep arguing
+Cantar una canción infantil en una boda|Leer un poema romántico en el recreo|Sing a nursery rhyme at a wedding|Read a love poem at recess
+Tener los calcetines empapados en el cine|Tener palomitas dentro de la camisa|Wear soaked socks at the movies|Get popcorn inside your shirt
+Que tu teléfono suene en un minuto de silencio|Que el despertador suene en un examen|Have your phone ring during a moment of silence|Have your alarm ring during a test
+Tropezar con la alfombra roja|Perder una sandalia al subir al escenario|Trip on the red carpet|Lose a sandal walking onstage
+Pedir perdón a un maniquí|Pedir consejos a una grabación|Apologize to a mannequin|Ask a recording for advice
+Que tu mamá responda por ti en una cita|Que tu papá dirija tus mensajes de amor|Have Mom answer for you on a date|Have Dad dictate your love texts
+Contar tu peor travesura a la abuela|Contar tu peor cita a los primos|Tell Grandma your worst prank|Tell your cousins about your worst date
+Estornudar sobre tu diploma|Derramar café sobre tu contrato|Sneeze on your diploma|Spill coffee on your contract
+Llevar un globo atado al tobillo una semana|Usar guantes de horno un día entero|Wear a balloon on your ankle for a week|Wear oven mitts all day
+Que se te olvide el regalo del intercambio|Que te toque el mismo regalo que diste|Forget your gift exchange present|Get your own gift back
+Arruinar una sorpresa por hablar de más|Fingir sorpresa durante media hora|Spoil a surprise by talking too much|Fake surprise for half an hour
+Llamar a tu ex en lugar del taxi|Mandar tu ubicación a tu dentista|Call your ex instead of a taxi|Send your location to the dentist
+Tener que improvisar un rap de disculpa|Escribir una carta de amor al refrigerador|Improvise an apology rap|Write a love letter to the fridge
+Que el mesero te cante en tu cumpleaños|Que anuncie tu edad por el altavoz|Have the waiter sing on your birthday|Have them announce your age over the speakers
+Sudar durante la foto oficial|Temblar de frío durante el discurso|Sweat through the official photo|Shiver throughout a speech
+Que te llamen por tu apodo infantil en el trabajo|Que lean tu antiguo correo de adolescente|Be called your childhood nickname at work|Have your teenage email address read aloud
+Comer una quesadilla sin poder doblarla|Comer una tostada sin hacer ruido|Eat a quesadilla without folding it|Eat a tostada without making a sound
+Manchar de mole una camisa blanca prestada|Tirar café en el asiento del anfitrión|Stain a borrowed white shirt with mole|Spill coffee on the host's seat
+Probar una salsa picante ante todos|Admitir que la salsa suave te hizo llorar|Taste hot salsa in front of everyone|Admit mild salsa made you cry
+Llegar a una cena con las manos vacías|Llevar un platillo que nadie pruebe|Arrive empty-handed for dinner|Bring a dish nobody tries
+Perder una apuesta con tu hermanito|Perder las escondidas contra tu abuela|Lose a bet to your little brother|Lose at hide-and-seek to Grandma
+Tomar el taxi de otro pasajero|Abrir la puerta del coche equivocado|Take another passenger's taxi|Open the wrong car door
+Pedir descuento en una tienda de lujo|Intentar pagar con puntos de otra tienda|Haggle at a luxury store|Try to use another store's reward points
+Aparecer como extra dormido en una película|Salir comiendo con la boca abierta en las noticias|Be a sleeping extra in a movie|Be on the news chewing with your mouth open
+Que te abracen cuando das la mano|Que te den la mano cuando abres los brazos|Get hugged while offering a handshake|Get a handshake while opening your arms
+Que un niño imite tu forma de caminar|Que un loro repita tu frase más molesta|Have a child copy your walk|Have a parrot repeat your most annoying phrase
+Perderte en tu propio barrio|Preguntar la dirección frente al letrero|Get lost in your own neighborhood|Ask for directions beside the sign
+Hacer una pregunta ya contestada|Responder a una pregunta que nadie hizo|Ask a question already answered|Answer a question nobody asked
+Recibir un aplauso cuando te tropiezas|Escuchar un coro de risas cuando te equivocas|Get applause when you trip|Hear group laughter when you mess up
+Bailar con el disfraz de mascota de un equipo|Ser el único que canta en la porra|Dance in a team mascot suit|Be the only person chanting in the stands
+Salir con un rulo en el cabello|Salir con espuma de afeitar en la oreja|Go out with a hair roller still in|Go out with shaving foam on your ear
+Que te presenten como experto en algo que desconoces|Que te pidan traducir un idioma que no hablas|Be introduced as an expert on an unfamiliar topic|Be asked to translate a language you don't speak
+Esperar solo en una fiesta equivocada|Saludar de abrazo a toda una familia desconocida|Wait alone at the wrong party|Hug an entire family of strangers
+Que tus amigos elijan tu tono de llamada|Que tus tíos elijan tu foto de perfil|Let your friends choose your ringtone|Let your relatives choose your profile picture
+Contar tu sueño más raro al vecino|Explicar tu búsqueda más rara al profesor|Tell a neighbor your weirdest dream|Explain your strangest search to a teacher
+Hacer fila una hora en el lugar equivocado|Perder tu turno por estar contando un chisme|Wait an hour in the wrong line|Miss your turn while gossiping
+Que la banda toque cada vez que entras|Que todos te aplaudan cada vez que sales|Have a band play every time you enter|Get applause every time you leave
+Pedir agua y recibir una serenata|Pedir la cuenta y recibir un pastel con velas|Ask for water and get a serenade|Ask for the check and get a birthday cake
+Hablar como bebé en una llamada formal|Hablar como locutor en una cita romántica|Use baby talk on a formal call|Use an announcer voice on a date
+Ser la única persona disfrazada|Ser la única persona sin disfraz|Be the only person in costume|Be the only one without a costume
+Dejar una huella en el cemento fresco|Sentarte en pintura fresca con ropa nueva|Leave a footprint in wet cement|Sit on fresh paint in new clothes
+Darte cuenta de que llevas el suéter al revés al final del día|Descubrir una mancha justo antes de la foto|Find out your sweater was inside out all day|Notice a stain right before a photo
+Mandar un audio de cinco minutos en silencio|Mandar uno de cinco minutos ensayando el saludo|Send five minutes of silence|Send five minutes of practicing hello
+Ganar un premio por llegar tarde|Ganar un trofeo por perderlo todo|Win an award for being late|Win a trophy for losing everything
+Llevar un pastel salado al concurso de postres|Servir un caldo dulce en la cena|Bring salty cake to a dessert contest|Serve sweet soup at dinner
+Reírte solo en una película de terror|Gritar de miedo en una comedia|Be the only one laughing in a horror movie|Scream in fear during a comedy
+Que te cante el peluquero mientras te corta el pelo|Que el taxista te pida calificar sus chistes|Have the barber sing throughout your haircut|Have the cab driver ask you to rate their jokes
+Quedarte sin batería al mostrar el boleto|Perder la contraseña al abrir la presentación|Run out of battery while showing a ticket|Forget the password to your presentation
+Presentar un baile frente a tu escuela|Leer tu diario de primaria en una reunión|Perform a dance at school|Read your childhood diary at a gathering
+No poder recordar cómo se llama tu jefe|No recordar en qué trabaja tu pareja|Forget your boss's name|Forget what your partner does for work
+Ir a trabajar con pantuflas de conejo|Hacer ejercicio con traje de oficina|Wear bunny slippers to work|Work out in a business suit
+Recibir un mensaje cariñoso del número equivocado|Contestar uno pensando que era para ti|Receive affection from a wrong number|Reply thinking it was meant for you
+Ir a la playa sin traje de baño|Ir a la nieve con sandalias|Go to the beach without swimwear|Go to the snow in sandals
+Cenar frente a un espejo gigante|Cenar con alguien que narra cada bocado|Eat facing a giant mirror|Eat with someone narrating every bite
+Que el DJ corte la música justo al cantar mal|Que repita tu peor nota tres veces|Have the DJ cut the music as you sing off-key|Have your worst note replayed three times
+Usar una bocina para pedir perdón|Pedir perdón con una pancarta en la plaza|Apologize over a loudspeaker|Apologize with a banner in the town square
+Tener que rimar cada pedido de comida|Pedir todo haciendo mímica|Order every meal in rhyme|Mime every order
+Que se abra tu maleta en la calle|Que se rompa tu bolsa en el autobús|Have your suitcase pop open in the street|Have your bag break on the bus
+Oler a cebolla durante una cita|Oler a pescado en una entrevista|Smell of onions on a date|Smell of fish at an interview
+Pedir la dirección de tu propia casa|Preguntar dónde está el mapa que sostienes|Ask for directions to your own home|Ask where the map in your hand is
+Olvidar la coreografía del vals|Pisar el vestido de la novia|Forget the waltz routine|Step on the bride's dress
+Caer al agua con tu traje de gala|Quedarte atrapado en un flotador de unicornio|Fall in the water in formalwear|Get stuck in a unicorn float
+Despertar a toda la casa buscando hielo|Despertar a los vecinos practicando canto|Wake the house looking for ice|Wake the neighbors practicing singing
+Regalar una foto tuya autografiada|Regalar un cupón para escuchar tus historias|Give a signed photo of yourself|Give a coupon to hear your stories
+Correr tras tu sombrero por una cancha|Perseguir tu toalla por la playa llena|Chase your hat across a playing field|Chase your towel across a crowded beach
+Que tu mochila ladre cada vez que la abres|Que tu puerta grite tu nombre al entrar|Have your backpack bark when opened|Have your door yell your name on arrival
+Llegar a cenar con manchas de pasta dental|Terminar la cena con salsa en la nariz|Arrive with toothpaste stains|End dinner with sauce on your nose
+Que tu abuela revise tu clóset|Que tus primos ordenen tu cuarto en público|Let Grandma inspect your closet|Have your cousins tidy your room in public
+Contar una mentira y que te suene la nariz|Ponerte rojo cada vez que guardas un secreto|Have your nose honk when you lie|Blush every time you keep a secret
+Salir al escenario sin saber por qué|Quedarte en el escenario sin saber cómo bajar|Go onstage without knowing why|Get stuck onstage without knowing how to leave
+Que se te escape un eructo en el brindis|Que se te salga agua por la nariz al reír|Burp during a toast|Laugh water out of your nose
+Que tu pareja escuche tus imitaciones|Que tu vecino descubra tu apodo para él|Have your partner hear your impressions|Have a neighbor discover your nickname for them
+Quedarte sin cambio al dar propina|Pedir prestado para el estacionamiento|Have no change for a tip|Borrow money for parking
+Pedir que repitan un nombre cinco veces|Usar un nombre inventado toda la noche|Ask someone's name five times|Use a made-up name all evening
+Que todos vean cómo lloras cortando cebolla|Que graben tu pelea con un frasco cerrado|Let everyone see you cry cutting onions|Be filmed struggling with a jar
+Usar un cartel que diga me perdí|Anunciar por micrófono que buscas a tu mamá|Wear a sign saying I'm lost|Announce you're looking for Mom over the PA
+Que tu comida cruja con cada mordida en una cita|Que tu silla rechine cada vez que respiras|Crunch loudly with every bite on a date|Have your chair squeak every time you breathe
+Cantar antes de hablar por teléfono|Hacer una reverencia después de cada llamada|Sing before speaking on the phone|Bow after every call
+Que te toque improvisar el menú de una boda|Que te pidan animar una fiesta sin invitados|Improvise a wedding menu|Host a party with no guests
+Decirle feliz cumpleaños a un desconocido|Felicitar a alguien que no ganó|Wish a stranger happy birthday|Congratulate someone who didn't win
+Vivir una semana con corte de hongo|Llevar cejas de brillantina un mes|Have a bowl cut for a week|Wear glitter eyebrows for a month
+Equivocarte en el saludo de un programa en vivo|Despedirte cuando apenas empieza|Botch the greeting on a live show|Say goodbye just as it starts
+Recibir un ramo de brócoli en la oficina|Llevar un ramo de rábanos a una cita|Get a broccoli bouquet at work|Bring a radish bouquet on a date
+Besar el aire al saludar|Chocar frentes al despedirte|Kiss the air during a greeting|Bump foreheads saying goodbye
+Que tu familia te vea hablar con el espejo|Que un extraño te vea ensayar una discusión|Have family see you talk to the mirror|Have a stranger see you rehearse an argument
+Comer una pizza con guantes de box|Comer arroz con un tenedor de juguete|Eat pizza with boxing gloves|Eat rice with a toy fork
+Gritar viva México en una boda sin querer|Gritar que vivan los novios en una graduación|Yell long live Mexico at a wedding by mistake|Cheer for the newlyweds at graduation
+Caminar con una suela despegada|Usar un cinturón que suene como cascabel|Walk with a loose shoe sole|Wear a jingling belt
+Llegar al hotel sin recordar tu reserva|Intentar entrar a tu cuarto en otro hotel|Forget your hotel booking details|Try your room key at another hotel
+Pedir algo imposible de pronunciar|Señalar el platillo de un desconocido|Order something impossible to pronounce|Point at a stranger's dish
+Olvidar que tenías la cámara prendida|Compartir la pantalla con tus memes abiertos|Forget your camera is on|Share your screen with your memes open
+Que te sigan diez palomas a una fiesta|Que te espere una cabra en la puerta del trabajo|Have ten pigeons follow you to a party|Have a goat waiting outside work
+Quedarte sin asiento en tu propia mesa|Pedirle a un desconocido compartir su silla|Have no seat at your own table|Ask a stranger to share a chair
+Hacer una fila de baile tú solo|Ser el único que no entiende el paso|Start a one-person conga line|Be the only one who misses the step
+Tener que leer la receta de tu peor platillo|Probarlo frente a un jurado de niños|Read out your worst recipe|Taste it in front of a panel of kids
+Que te entrevisten con el cabello mojado|Dar una charla con un bigote dibujado|Be interviewed with wet hair|Give a talk with a drawn-on mustache
+Entrar a la escuela con un globo de cumpleaños gigante|Que te recojan en una carroza de desfile|Enter school with a giant birthday balloon|Be picked up in a parade float
+Olvidar la letra del himno de tu equipo|Cantar el himno de sus rivales|Forget your team's anthem|Sing your rivals' anthem
+Llamar al mesero de la mesa vecina tres veces|Que tres mesas piensen que tú eres el mesero|Call the next table's waiter three times|Have three tables mistake you for the waiter
+Que se note tu regalo reciclado|Descubrir que tu regalo ya tenía dedicatoria|Get caught regifting|Find someone else's dedication in your present
+Dar un abrazo con las manos llenas de harina|Dar la mano con los dedos llenos de miel|Hug someone with flour on your hands|Shake hands with sticky honey fingers
+Que tu risa se escuche en todo el edificio|Que todos oigan tus suspiros en el elevador|Have your laugh echo through the building|Have everyone hear your sighs in the elevator
+Usar la misma ropa que el animador|Usar el mismo peinado que la mascota del equipo|Match the party host's clothes|Match the team mascot's hairstyle
+Explicar a la familia todos tus emojis recientes|Recrear tu último video favorito frente a ellos|Explain your recent emojis to your family|Reenact your favorite video for them
+Llevarte un premio por hablar demasiado|Recibir un diploma por dejar todo para mañana|Win a prize for talking too much|Get a diploma for procrastination
+Que el aguacate salga negro al presumirlo|Que tu tortilla se rompa en el primer taco|Show off an avocado that turns out brown|Tear your tortilla on the first taco
+Tener que cantar cada vez que pidas un favor|Tener que bailar cada vez que digas gracias|Sing every time you ask a favor|Dance every time you say thanks
+Pedir ayuda para bajar de una hamaca|Pedir ayuda para salir de una silla pequeña|Ask for help getting out of a hammock|Ask for help getting out of a tiny chair
+Dejar el coche sin recordar dónde en una plaza|Buscarlo una hora en el piso equivocado|Forget where you parked at the mall|Search the wrong floor for an hour
+Perder contra tu propia grabación en karaoke|Perder contra el perro en un concurso de talentos|Lose to your own karaoke recording|Lose to a dog in a talent show
+Que se te borre el discurso al llegar al podio|Que el discurso se imprima con tus notas privadas|Have your speech disappear at the podium|Print your speech with your private notes
+Cambiar el nombre del recién nacido en el brindis|Confundir la edad de la quinceañera|Get the baby's name wrong in a toast|Forget how old the quinceañera is
+Pasar una cita traduciendo todo con dibujos|Tener que responderle solo con preguntas|Spend a date translating everything into drawings|Only answer your date with questions
+Que un niño anuncie tu edad aproximada|Que un robot adivine tu edad en público|Let a kid announce your estimated age|Have a robot guess your age in public
+Usar una mochila que diga soy el favorito|Llevar una taza con tu foto y un corazón|Wear a backpack saying I'm the favorite|Carry a mug with your face and a heart
+Bailar con los abuelos en la plaza llena|Hacer abdominales en la fila del banco|Dance with your grandparents in a crowded square|Do crunches in the bank line
+Decir buen provecho en una sala de espera|Decir salud cuando alguien tose en un examen|Say enjoy your meal in a waiting room|Say bless you when someone coughs during a test
+Que se atore tu paraguas abierto en una tienda|Que el viento lo voltee frente a todos|Get your open umbrella stuck in a shop|Have the wind flip it in front of everyone
+Dar un discurso con la cara pintada de tigre|Dirigir una junta con orejas de conejo|Give a speech in tiger face paint|Lead a meeting in bunny ears
+Hacer un tutorial sin saber el tema|Participar en un concurso sin saber las reglas|Teach a tutorial on an unfamiliar topic|Enter a contest without knowing the rules
+Tener que usar un mapa para llegar a la cocina|Llevar gafete con tu nombre en casa|Need a map to reach the kitchen|Wear a name tag at home
+Que apaguen la música durante tu paso especial|Que enciendan la luz durante tu baile secreto|Have the music stop during your signature move|Have the lights come on during your secret dance
+Que se te caiga el helado sobre la mano de tu cita|Que le avientes azúcar al abrir un sobre|Drop ice cream on your date's hand|Spray sugar on them opening a packet
+Trabajarte un disfraz que nadie reconoce|Ganar mejor disfraz con ropa normal|Make a costume nobody recognizes|Win best costume in everyday clothes
+Confundir el baño con la cocina en una visita|Abrir el clóset buscando la salida|Mistake the bathroom for the kitchen on a visit|Open a closet looking for the exit
+Felicitar al cumpleañero con un día de retraso|Felicitarlo un mes antes por segunda vez|Wish someone happy birthday a day late|Wish them happy birthday a month early twice
+Que te reconozcan por tu ronquido|Que te reconozcan por tus pasos de baile|Be recognized by your snoring|Be recognized by your dance moves
+Tirar la pelota al pastel de una fiesta|Mandar el balón al puesto de flores|Knock a ball into a party cake|Kick a ball into a flower stall
+Despertar con un peinado imposible antes de una boda|Perder el peine antes de una entrevista|Wake up with wild hair before a wedding|Lose your comb before an interview
+Que tu peor foto sea estampilla|Que tu peor frase sea un anuncio de radio|Put your worst photo on a postage stamp|Turn your worst remark into a radio ad
+Imitar a tu jefe sin saber que está detrás|Imitar a tu tía en su videollamada|Imitate the boss standing behind you|Imitate your aunt on her own video call
+Ir por pan vestido de árbol navideño|Comprar regalos con barba de Santa pegada|Go buy bread dressed as a Christmas tree|Shop with a Santa beard glued on
+No encontrar el regalo que escondiste|Esconderlo en la bolsa de quien lo recibirá|Lose the present you hid|Hide it in the recipient's bag
+Pedir posada cantando fuera de tono|Ser quien no sabe abrir la puerta al final|Sing off-key at a posada|Be unable to open the door at the end
+Quedarte dormido antes de las doce|Gritar feliz año una hora antes|Fall asleep before midnight|Yell Happy New Year an hour early
+Que el perro se coma tu carta a Santa|Que tu familia lea la carta que escribiste de grande|Have the dog eat your letter to Santa|Have your family read the one you wrote as an adult
+Armar el árbol al revés en público|Dejarlo decorado hasta Semana Santa|Assemble a tree upside down in public|Leave it decorated until Easter
+Gritar tu deseo de Año Nuevo por error|Que lo lean en el brindis sin avisar|Shout your New Year's wish by mistake|Have it read at the toast without warning
+Que te toque cocinar para veinte el primero de enero|Lavar todos los platos de Nochebuena|Cook for twenty on New Year's Day|Wash all the Christmas Eve dishes
+Darle el regalo de tu pareja al jefe|Entregarle a tu pareja una agenda corporativa|Give your partner's gift to your boss|Give your partner a company planner
+Que te graben probando tu baile de Santa|Que te graben ensayando tu risa de duende|Get filmed practicing your Santa dance|Get filmed rehearsing your elf laugh
+Romper la estrella del árbol al colocarla|Tumbar el árbol al tomarte una selfie|Break the tree topper putting it up|Knock the tree over taking a selfie
+Servir la cena fría por estar sacando fotos|Olvidar sacar la cena del refrigerador|Serve dinner cold after taking too many photos|Forget to take dinner out of the fridge
+Perder el intercambio por llegar tarde|Recibir una foto tuya enmarcada del intercambio|Miss the gift exchange by being late|Receive a framed photo of yourself
+Recitar un villancico en el camión|Cantarlo por el altavoz del supermercado|Recite a carol on a bus|Sing it over the store speakers
+Cantarle a tu cena antes de probarla|Hablarle de usted a cada cubierto|Sing to dinner before eating|Address every fork and spoon formally
+Que tu tío cuente tu peor berrinche|Que tu hermana muestre tu primer baile grabado|Have your uncle tell your worst tantrum story|Have your sister show your first dance video
+Explicar un moretón causado por una almohada|Admitir que perdiste contra una puerta giratoria|Explain a bruise caused by a pillow|Admit you lost to a revolving door
+Subir al escenario cuando llamaron a otra persona|No subir cuando dijeron tu nombre tres veces|Go onstage when someone else is called|Miss your own name three times
+Hacer una fila para entrar a tu propia casa|Pedir identificación a todos tus familiares|Line up to enter your own house|Ask every relative for ID
+Que se escuche tu playlist de ejercicio en la misa|Que se oiga tu alarma de siesta en plena boda|Have your workout playlist start at church|Have your nap alarm go off at a wedding
+Presentar tu mascota a todos tus compañeros|Presentar a tus compañeros a tu mascota|Introduce your pet to all your coworkers|Introduce all your coworkers to your pet
+Explicar la última compra que escondiste|Modelar la prenda más rara de tu clóset|Explain your last hidden purchase|Model the strangest item in your closet
+Que tus primos te escriban una biografía|Que tus abuelos te elijan un nombre artístico|Let your cousins write your biography|Let your grandparents pick your stage name
+Quedarte con el micrófono sin saber qué decir|Decir demasiado sin saber que estaba prendido|Hold the mic with nothing to say|Say too much without knowing the mic was on

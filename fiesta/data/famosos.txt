@@ -1,7 +1,7 @@
 Luis Miguel/el sol|Cantante conocido como el Sol de México. Popularizó «La incondicional».
 Juan Gabriel/Juanga|El Divo de Juárez compuso «Amor eterno» y cantó en Bellas Artes.
 Vicente Fernández/Chente|El Charro de Huentitán interpretó «Volver, volver».
-Alejandro Fernández/el potrillo|Me apodan el Potrillo y mi papá fue Vicente Fernández.
+Alejandro Fernández/el potrillo|Alterno la música ranchera con el pop. Grabé «Como quien pierde una estrella».
 José José|Me llamaban el Príncipe de la Canción. Interpreté «El triste».
 Thalía|Actué en las telenovelas de las tres Marías y canté «Amor a la mexicana».
 Paulina Rubio|Fui parte de Timbiriche y me dicen la Chica Dorada.
@@ -9,8 +9,8 @@ Gloria Trevi|Soy de Monterrey y canté «Pelo suelto» y «Todos me miran».
 Julieta Venegas|Crecí en Tijuana, toco el acordeón y canto «Limón y sal».
 Natalia Lafourcade|Cantautora que creció en Veracruz y grabó «Hasta la raíz».
 Lila Downs|Cantante oaxaqueña de raíces mixtecas que grabó «La cumbia del mole».
-Ángela Aguilar|Mi papá es Pepe Aguilar y mi abuela fue Flor Silvestre. Canté «Dime cómo quieres».
-Pepe Aguilar|Soy hijo de Antonio Aguilar y Flor Silvestre. Grabé «Por mujeres como tú».
+Ángela Aguilar|Soy nieta de Flor Silvestre. Canté «Dime cómo quieres» con Christian Nodal.
+Pepe Aguilar|Soy hijo de Flor Silvestre. Grabé «Por mujeres como tú».
 Christian Nodal/Nodal|Sonorense que popularizó «Adiós amor» y el estilo mariacheño.
 Peso Pluma|Cantante de corridos nacido en Zapopan. Me apodan la Doble P.
 Carín León|Cantante de Hermosillo que interpretó «Primera cita» y «Según quién».
@@ -19,7 +19,7 @@ Joan Sebastian|El Poeta del Pueblo nació en Juliantla y cantó «Secreto de amo
 Chavela Vargas|Cantante nacida en Costa Rica y nacionalizada mexicana, famosa por «La Llorona» y su jorongo.
 Pedro Infante|Ídolo de Guamúchil, actué en «Nosotros los pobres» y «Los tres García».
 Jorge Negrete|Charro Cantor nacido en Guanajuato. Actué en «Dos tipos de cuidado» con Pedro Infante.
-Lola Beltrán|Me llamaban Lola la Grande. Mi voz ranchera hizo célebre «Cucurrucucú paloma».
+Lola Beltrán|Nací en El Rosario, Sinaloa. Mi voz ranchera hizo célebre «Cucurrucucú paloma».
 Silvia Pinal|Actriz de «Viridiana» y conductora de «Mujer, casos de la vida real».
 María Félix|Me apodaron la Doña tras protagonizar «Doña Bárbara» en 1943.
 Dolores del Río|Actriz de Durango que triunfó en Hollywood y protagonizó «María Candelaria».
@@ -35,7 +35,7 @@ Alfonso Cuarón/Cuarón|Director mexicano de «Roma» y «Gravedad».
 Alejandro González Iñárritu/Iñárritu|Dirigí «Amores perros», «Birdman» y «El renacido».
 Yalitza Aparicio/Yalitza|Actriz de Oaxaca nominada al Óscar por su debut en «Roma».
 Eiza González|Actriz y cantante mexicana que protagonizó «Lola, érase una vez» y apareció en «Baby Driver».
-Verónica Castro|Actriz y conductora de «Mala noche… ¡no!». Soy madre de Cristian Castro.
+Verónica Castro|Protagonicé «Rosa salvaje» y conduje el programa nocturno «Mala noche… ¡no!».
 Lucero|Me apodan la Novia de América. Canté «Electricidad» y protagonicé «Alborada».
 Anahí|Fui integrante de RBD y canté «Mi delirio».
 Danna Paola/Danna|Fui estrella infantil en «María Belén» y después actué en «Élite».
@@ -56,15 +56,15 @@ Rafael Márquez/Rafa Márquez|Me llaman el Káiser de Michoacán y jugué cinco 
 Jorge Campos|Portero de Acapulco famoso por mis uniformes multicolores y por jugar de delantero.
 Sergio Pérez/Checo Pérez/Checo|Piloto tapatío de Fórmula 1 al que le dicen Checo.
 Saúl Álvarez/Canelo/Canelo Álvarez|Boxeador pelirrojo de Jalisco que se coronó campeón indiscutido de peso supermediano.
-Julio César Chávez|Campeón de boxeo mexicano al que llamaban el César del Boxeo.
+Julio César Chávez|Gané títulos en tres divisiones y vencí a Meldrick Taylor en el último asalto de nuestra primera pelea.
 Ana Guevara/Ana Gabriela Guevara|Velocista sonorense que ganó plata en los 400 metros de Atenas 2004.
 Lorena Ochoa|Golfista de Guadalajara que llegó al primer lugar del ranking mundial en 2007.
 Paola Espinosa|Clavadista mexicana que ganó medallas olímpicas en Pekín y Londres en plataforma sincronizada.
-Fernando Valenzuela/El Toro|Lanzador de los Dodgers nacido en Sonora. Desaté la Fernandomanía.
+Fernando Valenzuela/El Toro|Lanzador zurdo de los Dodgers nacido en Sonora. Usé el número 34.
 Alexa Moreno|Gimnasta de Mexicali que ganó bronce mundial en salto de caballo en 2018.
 Michael Jackson|Cantante de «Thriller» conocido como el Rey del Pop y por el paso lunar.
 Elvis Presley/Elvis|Me llaman el Rey del Rock and Roll. Mi casa en Memphis se llama Graceland.
-Taylor Swift|Cantautora de «Shake It Off». Mis fans se llaman swifties.
+Taylor Swift|Pasé del country al pop y grabé «Shake It Off» para mi álbum «1989».
 Beyoncé/Beyonce Knowles|Fui parte de Destiny’s Child y canté «Single Ladies».
 Selena Quintanilla/Selena|Nací en Texas y me llaman la Reina del Tex-Mex. Canté «Como la flor».
 Lady Gaga|Mi nombre es Stefani Germanotta. Canté «Poker Face» y actué en «Nace una estrella».
@@ -74,9 +74,9 @@ Mariah Carey|Cantante de «All I Want for Christmas Is You», famosa por sus not
 Billie Eilish|Grabé «Bad Guy» con mi hermano Finneas y gané un Óscar por «No Time to Die».
 Bruno Mars|Nací en Hawái, interpreté «Just the Way You Are» y canté en «Uptown Funk».
 Ariana Grande|Cantante de «Thank U, Next» que actuó en el musical «Wicked».
-Jennifer Lopez/JLo/Jennifer López|Nací en el Bronx, protagonicé «Selena» y me apodan J.Lo.
+Jennifer Lopez/JLo/J Lo/Jennifer López|Nací en el Bronx, protagonicé «Selena» y canté «On the Floor».
 Selena Gomez|Canté «Lose You to Love Me» y actúo en «Only Murders in the Building».
-Miley Cyrus|Hija de Billy Ray Cyrus y cantante de «Flowers».
+Miley Cyrus|Pasé de protagonizar una serie musical de Disney Channel a cantar «Flowers».
 Britney Spears|Cantante de «Toxic» apodada la Princesa del Pop.
 Dolly Parton|Cantautora de country que escribió «Jolene» y creó el parque Dollywood.
 Stevie Wonder|Músico de Motown, pianista y cantante de «Isn’t She Lovely».
@@ -100,8 +100,8 @@ Zendaya|Actriz de «Duna» y «Euphoria» que comenzó en «A todo ritmo».
 Anne Hathaway|Protagonicé «El diario de la princesa» y gané un Óscar por «Los miserables».
 Marilyn Monroe|Actriz estadounidense de «Los caballeros las prefieren rubias», nacida Norma Jeane.
 Steven Spielberg/Spielberg|Director de «E.T.», «Tiburón» y «Parque Jurásico».
-George Lucas|Cineasta que creó «La guerra de las galaxias» y fundó Lucasfilm.
-Walt Disney/Disney|Productor que fundó con su hermano Roy un estudio de animación y abrió Disneyland en 1955.
+George Lucas|Dirigí «American Graffiti» antes de crear «La guerra de las galaxias».
+Walt Disney/Disney|Fundé con mi hermano Roy un estudio de animación y abrí un parque en California en 1955.
 Oprah Winfrey/Oprah|Presentadora de un famoso talk show con mi nombre. Actué en «El color púrpura».
 Michael Jordan/Jordan|Usé el 23 y gané seis campeonatos con los Bulls de Chicago.
 LeBron James/LeBron|Basquetbolista nacido en Akron, Ohio, apodado el Rey. Gané un título con Cleveland en 2016.
@@ -110,7 +110,7 @@ Stephen Curry/Steph Curry/Curry|Especialista en triples de los Warriors que usa 
 Serena Williams/Serena|Tenista hermana de Venus y ganadora de 23 títulos individuales de Grand Slam.
 Simone Biles|Gimnasta estadounidense con múltiples saltos y movimientos que llevan mi apellido.
 Michael Phelps/Phelps|Nadador que ganó ocho oros olímpicos en Pekín 2008.
-Tiger Woods|Golfista estadounidense apodado Tiger, campeón del Masters en 1997 y 2019.
+Tiger Woods|Gané mi primer Masters en 1997 y volví a llevarme la chaqueta verde en 2019.
 Muhammad Ali/Mohamed Alí/Cassius Clay|Boxeador nacido Cassius Clay, célebre por flotar como mariposa y picar como abeja.
 Tom Brady|Mariscal de campo que ganó siete Super Bowls, seis con los Patriots.
 Neil Armstrong/Armstrong|Astronauta estadounidense que dio el primer paso humano en la Luna.

@@ -1,0 +1,127 @@
+MX|Mexico|Mexico City|I'm home to Popocatépetl, Chichén Itzá and the birthplace of mariachi.
+US|United States/USA/US/United States of America/America/U S A/U S|Washington, D.C./Washington/Washington DC|From the Statue of Liberty to the Grand Canyon, I have 50 states.
+CA|Canada|Ottawa|My flag has a maple leaf. English and French are spoken here.
+GT|Guatemala|Guatemala City|My currency is the quetzal. Tikal lies in my jungle.
+BZ|Belize|Belmopan|My official language is English and I border Quintana Roo.
+HN|Honduras|Tegucigalpa|My currency is the lempira. I have the Maya ruins of Copán.
+SV|El Salvador|San Salvador|I'm the smallest country in Central America and I'm famous for pupusas.
+NI|Nicaragua|Managua|I'm home to Ometepe Island and Lake Cocibolca.
+CR|Costa Rica|San José|I'm known for the phrase “pura vida” and Arenal Volcano.
+PA|Panama|Panama City|A canal connects two oceans here, and a famous hat bears my name.
+CU|Cuba|Havana|Son and salsa fill my seaside promenade. José Martí was born here.
+DO|Dominican Republic/DR|Santo Domingo|I share an island with Haiti and have the beaches of Punta Cana.
+HT|Haiti|Port-au-Prince/Port au Prince|I occupy western Hispaniola. People here speak Haitian Creole.
+JM|Jamaica|Kingston|I'm the Caribbean island where reggae and Bob Marley were born.
+BS|Bahamas|Nassau|My islands southeast of Florida include the Exumas.
+BB|Barbados|Bridgetown|Rihanna was born on this island with a trident on its flag.
+TT|Trinidad and Tobago/Trinidad & Tobago|Port of Spain|My two main islands are off Venezuela. Calypso started here.
+CO|Colombia|Bogotá|Gabriel García Márquez and cumbia were born here. I have Pacific and Caribbean coasts.
+VE|Venezuela|Caracas|Angel Falls is in my Canaima National Park.
+EC|Ecuador|Quito|I have the Galápagos Islands and share my name with an imaginary line.
+PE|Peru|Lima|Machu Picchu is in my Andes and the Nazca Lines are near my coast.
+BO|Bolivia|Sucre|I have the Uyuni salt flats and share Lake Titicaca with Peru.
+CL|Chile|Santiago/Santiago de Chile|I'm long and narrow, home to the Atacama Desert and Easter Island.
+AR|Argentina|Buenos Aires|Aconcagua, La Bombonera stadium and Perito Moreno Glacier are all here.
+UY|Uruguay|Montevideo|I have the beaches of Punta del Este and hosted the first soccer World Cup.
+PY|Paraguay|Asunción|I'm landlocked and Guaraní is one of my official languages.
+BR|Brazil|Brasília|People here speak Portuguese, dance samba and visit Sugarloaf Mountain in Rio.
+GY|Guyana|Georgetown|I'm an English-speaking country in South America with Kaieteur Falls.
+SR|Suriname/Surinam|Paramaribo|I'm South America's smallest independent country. Dutch is my official language.
+IS|Iceland|Reykjavík|I'm a North Atlantic island with geysers and a famous Blue Lagoon.
+IE|Ireland|Dublin|I'm called the Emerald Isle and have the Cliffs of Moher.
+GB|United Kingdom/UK/U K/Great Britain/Britain|London|I include England, Scotland, Wales and Northern Ireland.
+PT|Portugal|Lisbon|Listen to fado here and try the custard tarts in Belém.
+ES|Spain|Madrid|My cities include Barcelona and Seville. I'm home to the Alhambra.
+FR|France|Paris|You'll find the Eiffel Tower and Palace of Versailles here.
+BE|Belgium|Brussels|I'm famous for waffles, chocolate and the Atomium.
+NL|Netherlands/Holland|Amsterdam|Think tulips, windmills and the canals of Amsterdam.
+LU|Luxembourg|Luxembourg|I'm a grand duchy between Belgium, France and Germany.
+DE|Germany|Berlin|I'm home to Bavaria, Munich's Oktoberfest and the Brandenburg Gate.
+CH|Switzerland|Bern|Think fine watches, fondue and a white cross on a square flag.
+IT|Italy|Rome|I'm shaped like a boot and have a leaning tower in Pisa.
+AT|Austria|Vienna|Mozart was born here in Salzburg. My palaces stand near the Danube.
+DK|Denmark|Copenhagen|I'm the birthplace of Hans Christian Andersen and LEGO bricks.
+SE|Sweden|Stockholm|ABBA started here. My flag has a yellow cross on blue.
+NO|Norway|Oslo|My fjords face the Atlantic. The Nobel Peace Prize is awarded here.
+FI|Finland|Helsinki|I'm called the Land of a Thousand Lakes. Rovaniemi is in my part of Lapland.
+PL|Poland|Warsaw|I'm the birthplace of Chopin and home to historic Kraków.
+CZ|Czechia/Czech Republic|Prague|My capital has the Charles Bridge and a medieval astronomical clock.
+SK|Slovakia|Bratislava|I share the Tatra Mountains with Poland. My capital is on the Danube.
+HU|Hungary|Budapest|Buda and Pest form my capital. My cuisine uses lots of paprika.
+RO|Romania|Bucharest|The Carpathian Mountains cross my region of Transylvania.
+BG|Bulgaria|Sofia|I have a Valley of Roses and a Black Sea coast south of Romania.
+GR|Greece|Athens|I'm the birthplace of the ancient Olympics and home to Santorini.
+HR|Croatia|Zagreb|The walled city of Dubrovnik is on my Adriatic coast.
+SI|Slovenia|Ljubljana|My Lake Bled has a little island with a church.
+RS|Serbia|Belgrade|Novak Djokovic was born here. The Danube and Sava meet in my capital.
+AL|Albania|Tirana|My flag is red with a black double-headed eagle.
+BA|Bosnia and Herzegovina/Bosnia|Sarajevo|I have the bridge at Mostar and hosted the 1984 Winter Olympics.
+MT|Malta|Valletta|My small archipelago south of Sicily includes Gozo and Comino.
+EE|Estonia|Tallinn|I'm the northernmost of the three Baltic states.
+LV|Latvia|Riga|I lie between Estonia and Lithuania on the Baltic Sea.
+LT|Lithuania|Vilnius|I'm the largest Baltic state and I love basketball.
+UA|Ukraine|Kyiv/Kiev|My flag is blue and yellow. The Dnipro River flows through my capital.
+MD|Moldova|Chișinău/Chisinau|I lie between Romania and Ukraine. My capital is Chișinău.
+TR|Turkey/Türkiye|Ankara|Istanbul spans two continents here. Colorful balloons float over Cappadocia.
+GE|Georgia|Tbilisi|I'm in the Caucasus and have five red crosses on my flag.
+AM|Armenia|Yerevan|My capital is Yerevan and I'm home to Lake Sevan.
+AZ|Azerbaijan|Baku|My Flame Towers overlook the Caspian Sea.
+RU|Russia|Moscow|I'm the world's largest country and home to St. Basil's Cathedral.
+MA|Morocco|Rabat|My cities include Marrakech, Casablanca and the blue city of Chefchaouen.
+DZ|Algeria|Algiers|I'm Africa's largest country by area and I border Morocco.
+TN|Tunisia|Tunis|I have the ruins of ancient Carthage in North Africa.
+LY|Libya|Tripoli|I'm between Egypt and Tunisia and have the Roman ruins of Leptis Magna.
+EG|Egypt|Cairo|I have the pyramids of Giza and the Great Sphinx near the Nile.
+SD|Sudan|Khartoum|The Blue Nile and White Nile meet in my capital.
+ET|Ethiopia|Addis Ababa|I'm home to Lalibela. The Blue Nile begins at my Lake Tana.
+KE|Kenya|Nairobi|My Maasai Mara reserve is famous for the wildebeest migration.
+TZ|Tanzania|Dodoma|My highest point is Kilimanjaro. I also have the islands of Zanzibar.
+UG|Uganda|Kampala|Mountain gorillas live in my Bwindi forest. My capital is Kampala.
+RW|Rwanda|Kigali|I'm called the Land of a Thousand Hills. My capital is Kigali.
+NG|Nigeria|Abuja|I'm Africa's most populous country. My film industry is called Nollywood.
+GH|Ghana|Accra|I was once called the Gold Coast. My flag has a black star.
+SN|Senegal|Dakar|My capital gave its name to a famous rally that started in Paris.
+CM|Cameroon|Yaoundé|My national soccer team is known as the Indomitable Lions.
+AO|Angola|Luanda|Portuguese is spoken here. My capital, Luanda, is on Africa's Atlantic coast.
+MZ|Mozambique|Maputo|The channel between Madagascar and mainland Africa bears my name.
+MG|Madagascar|Antananarivo|I'm a huge African island with lemurs and baobab trees.
+NA|Namibia|Windhoek|My Namib Desert dunes reach the Atlantic Ocean.
+BW|Botswana|Gaborone|I have the vast inland Okavango Delta in southern Africa.
+ZW|Zimbabwe|Harare|I share Victoria Falls with Zambia. My capital is Harare.
+ZM|Zambia|Lusaka|My capital is Lusaka and I share Victoria Falls with Zimbabwe.
+ZA|South Africa|Pretoria|Nelson Mandela was born here. Cape Town is home to Table Mountain.
+AE|United Arab Emirates/UAE/U A E|Abu Dhabi|Dubai and Abu Dhabi are two of my seven emirates.
+SA|Saudi Arabia|Riyadh|Mecca and Medina are both in my territory.
+QA|Qatar|Doha|I'm a peninsula in the Persian Gulf that hosted the 2022 World Cup.
+JO|Jordan|Amman|My ancient city of Petra was carved into pink stone.
+LB|Lebanon|Beirut|A green cedar adorns my flag. My capital is on the Mediterranean.
+IQ|Iraq|Baghdad|I have the ruins of Babylon and the Tigris River.
+IR|Iran|Tehran|Ancient Persepolis tells my story. I was once called Persia.
+OM|Oman|Muscat|I'm in the southeast of the Arabian Peninsula. My capital is Muscat.
+KZ|Kazakhstan|Astana|I'm the world's largest landlocked country and home to the Baikonur Cosmodrome.
+UZ|Uzbekistan|Tashkent|My Silk Road cities include Samarkand and Bukhara.
+IN|India|New Delhi/Delhi|I have the Taj Mahal in Agra and Bollywood studios in Mumbai.
+PK|Pakistan|Islamabad|The Indus River runs through me. My cities include Karachi and Lahore.
+NP|Nepal|Kathmandu|My flag has two triangles. I share the summit of Everest with China.
+BT|Bhutan|Thimphu|My flag has a white dragon and I measure Gross National Happiness.
+BD|Bangladesh|Dhaka|My flag is a red disk on green. My capital is Dhaka.
+LK|Sri Lanka|Sri Jayawardenapura Kotte|I'm the island south of India once known as Ceylon.
+MV|Maldives|Malé|I'm a nation of Indian Ocean atolls. My capital is Malé.
+CN|China|Beijing/Peking|I'm home to giant pandas and the Great Wall.
+MN|Mongolia|Ulaanbaatar/Ulan Bator|I lie between China and Russia. I'm the land of Genghis Khan.
+JP|Japan|Tokyo|Mount Fuji rises on my islands and cherry trees bloom here in spring.
+KR|South Korea/Republic of Korea|Seoul|K-pop and the TV dramas from Seoul became global sensations here.
+TH|Thailand|Bangkok|I was once called Siam and have the beaches of Phuket.
+VN|Vietnam/Viet Nam|Hanoi|I'm known for Ha Long Bay, pho soup and conical hats.
+KH|Cambodia|Phnom Penh|The temple of Angkor Wat appears on my flag.
+LA|Laos|Vientiane|I'm the only landlocked country in Southeast Asia.
+MY|Malaysia|Kuala Lumpur|The Petronas Towers dominate my capital's skyline.
+SG|Singapore|Singapore|I'm an Asian city-state with a statue that's half lion, half fish.
+ID|Indonesia|Jakarta|My islands include Java, Bali and Komodo.
+PH|Philippines|Manila|I'm an Asian archipelago with islands such as Luzon and Mindanao.
+AU|Australia|Canberra|Kangaroos and koalas live here. I have the Great Barrier Reef.
+NZ|New Zealand|Wellington|I'm home to the kiwi, the Māori people and the All Blacks.
+FJ|Fiji|Suva|My largest islands in the South Pacific are Viti Levu and Vanua Levu.
+PG|Papua New Guinea/PNG|Port Moresby|I occupy the eastern half of the island of New Guinea.
+WS|Samoa|Apia|My capital is Apia. My two main islands are Upolu and Savai'i.
+TO|Tonga|Nuku'alofa|I'm a Polynesian kingdom with its capital in Nuku'alofa.

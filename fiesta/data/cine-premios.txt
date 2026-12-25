@@ -1,0 +1,260 @@
+Titanic|tt0120338|1997|2264|Oscar|https://www.oscars.org/oscars/ceremonies/1998
+The Lion King|tt0110357|1994|979|Oscar|https://www.oscars.org/oscars/ceremonies/1995
+Finding Nemo|tt0266543|2003|941|Oscar|https://www.oscars.org/oscars/ceremonies/2004
+Up|tt1049413|2009|735|Oscar|https://www.oscars.org/oscars/ceremonies/2010
+Toy Story|tt0114709|1995|401|Oscar|https://www.oscars.org/oscars/ceremonies/1996
+Ghostbusters|tt0087332|1984|296|Saturn|https://en.wikipedia.org/wiki/Saturn_Award_for_Best_Fantasy_Film
+Home Alone|tt0099785|1990|478|Kids’ Choice Award|https://en.wikipedia.org/wiki/Kids%27_Choice_Award_for_Favorite_Movie
+Jurassic Park|tt0107290|1993|1103|Oscar|https://www.oscars.org/oscars/ceremonies/1994
+Back to the Future|tt0088763|1985|391|Oscar|https://www.oscars.org/oscars/ceremonies/1986
+E.T. the Extra-Terrestrial|tt0083866|1982|797|Oscar|https://www.oscars.org/oscars/ceremonies/1983
+Kung Fu Panda|tt0441773|2008|632|Annie|https://en.wikipedia.org/wiki/Annie_Award_for_Outstanding_Achievement_for_Music_in_a_Feature_Production
+Frozen|tt2294629|2013|1308|Oscar|https://www.oscars.org/oscars/ceremonies/2014
+Coco|tt2380307|2017|830|Oscar|https://www.oscars.org/oscars/ceremonies/2018
+Shrek|tt0126029|2001|490|Oscar|https://www.oscars.org/oscars/ceremonies/2002
+Cinderella|tt1661199|2015|542|Saturn|https://en.wikipedia.org/wiki/Saturn_Award_for_Best_Fantasy_Film
+Beauty and the Beast|tt0101414|1991|451|Oscar|https://www.oscars.org/oscars/ceremonies/1992
+Ratatouille|tt0382932|2007|623|Oscar|https://www.oscars.org/oscars/ceremonies/2008
+Cars|tt0317219|2006|485|Saturn|https://en.wikipedia.org/wiki/Saturn_Award_for_Best_Animated_Film
+Monsters, Inc.|tt0198781|2001|579|Oscar|https://www.oscars.org/oscars/ceremonies/2002
+Inside Out|tt2096673|2015|859|Oscar|https://www.oscars.org/oscars/ceremonies/2016
+The Incredibles|tt0317705|2004|631|Oscar|https://www.oscars.org/oscars/ceremonies/2005
+Brave|tt1217209|2012|538|Oscar|https://www.oscars.org/oscars/ceremonies/2013
+Encanto|tt2953050|2021|261|Oscar|https://www.oscars.org/oscars/ceremonies/2022
+Mulan|tt0120762|1998|304|Annie|https://en.wikipedia.org/wiki/Annie_Award_for_Outstanding_Achievement_for_Music_in_a_Feature_Production
+Alice in Wonderland|tt1014759|2010|1025|Oscar|https://www.oscars.org/oscars/ceremonies/2011
+Aladdin|tt0103639|1992|504|Oscar|https://www.oscars.org/oscars/ceremonies/1993
+Madagascar|tt0351283|2005|543|Kids’ Choice Award|https://en.wikipedia.org/wiki/Kids%27_Choice_Award_for_Favorite_Animated_Movie
+How to Train Your Dragon|tt0892769|2010|494|Annie|https://en.wikipedia.org/wiki/Annie_Award_for_Outstanding_Achievement_for_Music_in_a_Feature_Production
+Puss in Boots|tt0448694|2011|554|Saturn|https://en.wikipedia.org/wiki/Saturn_Award_for_Best_Animated_Film
+Zootopia|tt2948356|2016|1025|Oscar|https://www.oscars.org/oscars/ceremonies/2017
+Happy Feet|tt0366548|2006|384|Oscar|https://www.oscars.org/oscars/ceremonies/2007
+How the Grinch Stole Christmas|tt0170016|2000|350|Oscar|https://www.oscars.org/oscars/ceremonies/2001
+King Kong|tt0360717|2005|556|Oscar|https://www.oscars.org/oscars/ceremonies/2006
+Jaws|tt0073195|1975|490|Oscar|https://www.oscars.org/oscars/ceremonies/1976
+Forrest Gump|tt0109830|1994|678|Oscar|https://www.oscars.org/oscars/ceremonies/1995
+The Matrix|tt0133093|1999|473|Oscar|https://www.oscars.org/oscars/ceremonies/2000
+Gladiator|tt0172495|2000|465|Oscar|https://www.oscars.org/oscars/ceremonies/2001
+Spider-Man|tt0145487|2002|810|Saturn|https://en.wikipedia.org/wiki/Saturn_Award_for_Best_Music
+Batman|tt0096895|1989|411|Oscar|https://www.oscars.org/oscars/ceremonies/1990
+Superman|tt0078346|1978|300|Oscar|https://www.oscars.org/oscars/ceremonies/1979
+Iron Man|tt0371746|2008|585|Saturn|https://en.wikipedia.org/wiki/Saturn_Award_for_Best_Science_Fiction_Film
+Men in Black|tt0119654|1997|589|Oscar|https://www.oscars.org/oscars/ceremonies/1998
+Godzilla vs. Kong|tt5034838|2021|470|Saturn|https://en.wikipedia.org/wiki/Saturn_Award_for_Best_Special_Effects
+Avatar|tt0499549|2009|2923|Oscar|https://www.oscars.org/oscars/ceremonies/2010
+Interstellar|tt0816692|2014|781|Oscar|https://www.oscars.org/oscars/ceremonies/2015
+The Martian|tt3659388|2015|630|Golden Globe|https://en.wikipedia.org/wiki/Golden_Globe_Award_for_Best_Motion_Picture_%E2%80%93_Musical_or_Comedy
+Jumanji|tt0113497|1995|262|Saturn|https://en.wikipedia.org/wiki/Saturn_Award_for_Best_Special_Effects
+The Devil Wears Prada|tt0458352|2006|326|Golden Globe|https://en.wikipedia.org/wiki/Golden_Globe_Award_for_Best_Actress_in_a_Motion_Picture_%E2%80%93_Musical_or_Comedy
+La La Land|tt3783958|2016|565|Oscar|https://www.oscars.org/oscars/ceremonies/2017
+The Greatest Showman|tt1485796|2017|472|Saturn|https://en.wikipedia.org/wiki/Saturn_Award_for_Best_Action_or_Adventure_Film
+Cast Away|tt0162222|2000|429|Golden Globe|https://en.wikipedia.org/wiki/Golden_Globe_Award_for_Best_Actor_in_a_Motion_Picture_%E2%80%93_Drama
+The Truman Show|tt0120382|1998|264|Saturn|https://en.wikipedia.org/wiki/Saturn_Award_for_Best_Fantasy_Film
+The Curious Case of Benjamin Button|tt0421715|2008|335|Oscar|https://www.oscars.org/oscars/ceremonies/2009
+The Hunger Games|tt1392170|2012|695|Kids’ Choice Award|https://en.wikipedia.org/wiki/Kids%27_Choice_Award_for_Favorite_Movie
+Twilight|tt1099212|2008|405|MTV Movie Award|https://en.wikipedia.org/wiki/MTV_Movie_Award_for_Movie_of_the_Year
+Tarzan|tt0120855|1999|448|Oscar|https://www.oscars.org/oscars/ceremonies/2000
+The Jungle Book|tt3040964|2016|967|Oscar|https://www.oscars.org/oscars/ceremonies/2017
+Spirited Away|tt0245429|2001|360|Oscar|https://www.oscars.org/oscars/ceremonies/2002
+A Quiet Place|tt6644200|2018|340|Saturn|https://en.wikipedia.org/wiki/Saturn_Award_for_Best_Horror_Film
+Armageddon|tt0120591|1998|553|Saturn|https://en.wikipedia.org/wiki/Saturn_Award_for_Best_Science_Fiction_Film
+The Day After Tomorrow|tt0319262|2004|552|BAFTA|https://en.wikipedia.org/wiki/BAFTA_Award_for_Best_Special_Visual_Effects
+Top Gun|tt0092099|1986|360|Oscar|https://www.oscars.org/oscars/ceremonies/1987
+Gravity|tt1454468|2013|739|Oscar|https://www.oscars.org/oscars/ceremonies/2014
+Transformers|tt0418279|2007|709|MTV Movie Award|https://en.wikipedia.org/wiki/MTV_Movie_Award_for_Movie_of_the_Year
+Wreck-It Ralph|tt1772341|2012|471|Kids’ Choice Award|https://en.wikipedia.org/wiki/Kids%27_Choice_Award_for_Favorite_Animated_Movie
+Big Hero 6|tt2245084|2014|672|Oscar|https://www.oscars.org/oscars/ceremonies/2015
+Despicable Me|tt1323594|2010|544|Kids’ Choice Award|https://en.wikipedia.org/wiki/Kids%27_Choice_Award_for_Favorite_Animated_Movie
+Finding Dory|tt2277860|2016|1029|Saturn|https://en.wikipedia.org/wiki/Saturn_Award_for_Best_Animated_Film
+The Boy and the Heron|tt6587046|2023|295|Oscar|https://www.oscars.org/oscars/ceremonies/2024
+The Wild Robot|tt29623480|2024|334|Saturn|https://en.wikipedia.org/wiki/Saturn_Award_for_Best_Animated_Film
+The Lego Movie|tt1490017|2014|470|Saturn|https://en.wikipedia.org/wiki/Saturn_Award_for_Best_Animated_Film
+A Minecraft Movie|tt3566834|2025|960|Kids’ Choice Award|https://en.wikipedia.org/wiki/Kids%27_Choice_Award_for_Favorite_Movie_Actor
+Babe|tt0112431|1995|254|Oscar|https://www.oscars.org/oscars/ceremonies/1996
+Alvin and the Chipmunks|tt0952640|2007|365|Kids’ Choice Award|https://en.wikipedia.org/wiki/Kids%27_Choice_Award_for_Favorite_Movie
+The Karate Kid|tt1155076|2010|359|Kids’ Choice Award|https://en.wikipedia.org/wiki/Kids%27_Choice_Award_for_Favorite_Movie
+The Blind Side|tt0878804|2009|309|Oscar|https://www.oscars.org/oscars/ceremonies/2010
+Mrs. Doubtfire|tt0107614|1993|441|Oscar|https://www.oscars.org/oscars/ceremonies/1994
+Fantastic Beasts and Where to Find Them|tt3183660|2016|816|Oscar|https://www.oscars.org/oscars/ceremonies/2017
+Wonder Woman|tt0451279|2017|823|Saturn|https://en.wikipedia.org/wiki/Saturn_Award_for_Best_Actress
+Black Panther|tt1825683|2018|1349|Oscar|https://www.oscars.org/oscars/ceremonies/2019
+Ant-Man|tt0478970|2015|519|Saturn|https://en.wikipedia.org/wiki/Saturn_Award_for_Best_Comic-to-Film_Motion_Picture
+Guardians of the Galaxy|tt2015381|2014|773|Saturn|https://en.wikipedia.org/wiki/Saturn_Award_for_Best_Comic-to-Film_Motion_Picture
+Doctor Strange|tt1211837|2016|677|Saturn|https://en.wikipedia.org/wiki/Saturn_Award_for_Best_Comic-to-Film_Motion_Picture
+The Dark Knight|tt0468569|2008|1008|Oscar|https://www.oscars.org/oscars/ceremonies/2009
+Spider-Man: Into the Spider-Verse|tt4633694|2018|394|Oscar|https://www.oscars.org/oscars/ceremonies/2019
+The Avengers|tt0848228|2012|1520|Saturn|https://en.wikipedia.org/wiki/Saturn_Award_for_Best_Science_Fiction_Film
+Casper|tt0112642|1995|290|Saturn|https://en.wikipedia.org/wiki/Saturn_Award_for_Best_Performance_by_a_Younger_Actor
+Wonka|tt6166392|2023|634|Kids’ Choice Award|https://en.wikipedia.org/wiki/Kids%27_Choice_Award_for_Favorite_Movie_Actor
+Barbie|tt1517268|2023|1447|Oscar|https://www.oscars.org/oscars/ceremonies/2024
+Wicked|tt1262426|2024|764|Oscar|https://www.oscars.org/oscars/ceremonies/2025
+Avengers: Endgame|tt4154796|2019|2942|Kids’ Choice Award|https://en.wikipedia.org/wiki/Kids%27_Choice_Award_for_Favorite_Movie
+Avatar: The Way of Water|tt1630029|2022|2334|Oscar|https://www.oscars.org/oscars/ceremonies/2023
+Avengers: Infinity War|tt4154756|2018|2052|Kids’ Choice Award|https://en.wikipedia.org/wiki/Kids%27_Choice_Award_for_Favorite_Movie
+Spider-Man: No Way Home|tt10872600|2021|1921|Kids’ Choice Award|https://en.wikipedia.org/wiki/Kids%27_Choice_Award_for_Favorite_Movie
+Zootopia 2|tt26443597|2025|1870|Saturn|https://en.wikipedia.org/wiki/Saturn_Award_for_Best_Animated_Film
+Inside Out 2|tt22022452|2024|1698|Kids’ Choice Award|https://en.wikipedia.org/wiki/Kids%27_Choice_Award_for_Favorite_Animated_Movie
+Jurassic World|tt0369610|2015|1671|Saturn|https://en.wikipedia.org/wiki/Saturn_Award_for_Best_Performance_by_a_Younger_Actor
+Furious 7|tt2820852|2015|1515|Saturn|https://en.wikipedia.org/wiki/Saturn_Award_for_Best_Action_or_Adventure_Film
+Top Gun: Maverick|tt1745960|2022|1503|Oscar|https://www.oscars.org/oscars/ceremonies/2023
+Avatar: Fire and Ash|tt1757678|2025|1485|Oscar|https://www.oscars.org/oscars/ceremonies/2026
+Harry Potter and the Deathly Hallows: Part 2|tt1201607|2011|1342|Saturn|https://en.wikipedia.org/wiki/Saturn_Award_for_Best_Fantasy_Film
+Deadpool & Wolverine|tt6263850|2024|1338|Saturn|https://en.wikipedia.org/wiki/Saturn_Award_for_Best_Action_or_Adventure_Film
+Incredibles 2|tt3606756|2018|1243|Kids’ Choice Award|https://en.wikipedia.org/wiki/Kids%27_Choice_Award_for_Favorite_Animated_Movie
+Iron Man 3|tt1300854|2013|1215|Saturn|https://en.wikipedia.org/wiki/Saturn_Award_for_Best_Comic-to-Film_Motion_Picture
+Captain America: Civil War|tt3498820|2016|1155|Saturn|https://en.wikipedia.org/wiki/Saturn_Award_for_Best_Performance_by_a_Younger_Actor
+The Lord of the Rings: The Return of the King|tt0167260|2003|1138|Oscar|https://www.oscars.org/oscars/ceremonies/2004
+Spider-Man: Far from Home|tt6320628|2019|1132|Saturn|https://en.wikipedia.org/wiki/Saturn_Award_for_Best_Performance_by_a_Younger_Actor
+Skyfall|tt1074638|2012|1110|Oscar|https://www.oscars.org/oscars/ceremonies/2013
+Joker|tt7286456|2019|1078|Oscar|https://www.oscars.org/oscars/ceremonies/2020
+Toy Story 4|tt1979376|2019|1073|Oscar|https://www.oscars.org/oscars/ceremonies/2020
+Toy Story 3|tt0435761|2010|1067|Oscar|https://www.oscars.org/oscars/ceremonies/2011
+Pirates of the Caribbean: Dead Man's Chest|tt0383574|2006|1066|Oscar|https://www.oscars.org/oscars/ceremonies/2007
+Rogue One: A Star Wars Story|tt3748528|2016|1058|Saturn|https://en.wikipedia.org/wiki/Saturn_Award_for_Best_Science_Fiction_Film
+Star Wars: Episode I - The Phantom Menace|tt0120915|1999|1046|Saturn|https://en.wikipedia.org/wiki/Saturn_Award_for_Best_Special_Effects
+Oppenheimer|tt15398776|2023|975|Oscar|https://www.oscars.org/oscars/ceremonies/2024
+The Hobbit: The Battle of the Five Armies|tt2310332|2014|962|Saturn|https://en.wikipedia.org/wiki/Saturn_Award_for_Best_Fantasy_Film
+Jumanji: Welcome to the Jungle|tt2283362|2017|962|Kids’ Choice Award|https://en.wikipedia.org/wiki/Kids%27_Choice_Award_for_Favorite_Movie
+Pirates of the Caribbean: At World's End|tt0449088|2007|961|Kids’ Choice Award|https://en.wikipedia.org/wiki/Kids%27_Choice_Award_for_Favorite_Movie_Actor
+Harry Potter and the Deathly Hallows: Part 1|tt0926084|2010|960|MTV Movie Award|https://en.wikipedia.org/wiki/MTV_Movie_Award_for_Best_Villain
+Doctor Strange in the Multiverse of Madness|tt9419884|2022|955|Saturn|https://en.wikipedia.org/wiki/Saturn_Award_for_Best_Music
+The Lord of the Rings: The Two Towers|tt0167261|2002|945|Oscar|https://www.oscars.org/oscars/ceremonies/2003
+Harry Potter and the Half-Blood Prince|tt0417741|2009|941|MTV Movie Award|https://en.wikipedia.org/wiki/MTV_Movie_Award_for_Best_Villain
+Minions: The Rise of Gru|tt5113044|2022|940|Kids’ Choice Award|https://en.wikipedia.org/wiki/Kids%27_Choice_Award_for_Favorite_Animated_Movie
+Bohemian Rhapsody|tt1727824|2018|911|Oscar|https://www.oscars.org/oscars/ceremonies/2019
+No Time to Die|tt2382320|2021|906|Oscar|https://www.oscars.org/oscars/ceremonies/2022
+Spectre|tt2379713|2015|905|Oscar|https://www.oscars.org/oscars/ceremonies/2016
+Star Wars: Episode III - Revenge of the Sith|tt0121766|2005|905|Saturn|https://en.wikipedia.org/wiki/Saturn_Award_for_Best_Science_Fiction_Film
+Harry Potter and the Goblet of Fire|tt0330373|2005|901|Kids’ Choice Award|https://en.wikipedia.org/wiki/Kids%27_Choice_Award_for_Favorite_Movie
+The Lord of the Rings: The Fellowship of the Ring|tt0120737|2001|898|Oscar|https://www.oscars.org/oscars/ceremonies/2002
+The Twilight Saga: Breaking Dawn - Part 2|tt1673434|2012|888|Kids’ Choice Award|https://en.wikipedia.org/wiki/Kids%27_Choice_Award_for_Favorite_Movie_Actress
+Spider-Man: Homecoming|tt2250912|2017|880|Saturn|https://en.wikipedia.org/wiki/Saturn_Award_for_Best_Performance_by_a_Younger_Actor
+The Hunger Games: Catching Fire|tt1951264|2013|869|Kids’ Choice Award|https://en.wikipedia.org/wiki/Kids%27_Choice_Award_for_Favorite_Movie
+Guardians of the Galaxy: Vol. 2|tt3896198|2017|863|Saturn|https://en.wikipedia.org/wiki/Saturn_Award_for_Best_Special_Effects
+Inception|tt1375666|2010|863|Oscar|https://www.oscars.org/oscars/ceremonies/2011
+Black Panther: Wakanda Forever|tt9114286|2022|859|Oscar|https://www.oscars.org/oscars/ceremonies/2023
+Guardians of the Galaxy Vol. 3|tt6791350|2023|845|Saturn|https://en.wikipedia.org/wiki/Saturn_Award_for_Best_Comic-to-Film_Motion_Picture
+Mission: Impossible - Fallout|tt4912910|2018|824|Saturn|https://en.wikipedia.org/wiki/Saturn_Award_for_Best_Action_or_Adventure_Film
+Independence Day|tt0116629|1996|817|Oscar|https://www.oscars.org/oscars/ceremonies/1997
+Fast & Furious 6|tt1905041|2013|788|Saturn|https://en.wikipedia.org/wiki/Saturn_Award_for_Best_Action_or_Adventure_Film
+Spider-Man 2|tt0316654|2004|788|Oscar|https://www.oscars.org/oscars/ceremonies/2005
+Deadpool|tt1431045|2016|782|Saturn|https://en.wikipedia.org/wiki/Saturn_Award_for_Best_Actor
+Star Wars: Episode IV - A New Hope|tt0076759|1977|775|Oscar|https://www.oscars.org/oscars/ceremonies/1978
+The Hunger Games: Mockingjay - Part 1|tt1951265|2014|762|Kids’ Choice Award|https://en.wikipedia.org/wiki/Kids%27_Choice_Award_for_Favorite_Movie
+Suicide Squad|tt1386697|2016|749|Oscar|https://www.oscars.org/oscars/ceremonies/2017
+The Chronicles of Narnia: The Lion, the Witch and the Wardrobe|tt0363771|2005|745|Oscar|https://www.oscars.org/oscars/ceremonies/2006
+The Twilight Saga: Breaking Dawn - Part 1|tt1324999|2011|731|MTV Movie Award|https://en.wikipedia.org/wiki/MTV_Movie_Award_for_Movie_of_the_Year
+Dune: Part Two|tt15239678|2024|730|Oscar|https://www.oscars.org/oscars/ceremonies/2025
+The Amazing Spider-Man 2|tt1872181|2014|728|Kids’ Choice Award|https://en.wikipedia.org/wiki/Kids%27_Choice_Award_for_Favorite_Movie_Actress
+The Twilight Saga: New Moon|tt1259571|2009|714|MTV Movie Award|https://en.wikipedia.org/wiki/MTV_Movie_Award_for_Movie_of_the_Year
+The Twilight Saga: Eclipse|tt1325004|2010|700|MTV Movie Award|https://en.wikipedia.org/wiki/MTV_Movie_Award_for_Movie_of_the_Year
+Mission: Impossible - Ghost Protocol|tt1229238|2011|694|Saturn|https://en.wikipedia.org/wiki/Saturn_Award_for_Best_Action_or_Adventure_Film
+Spider-Man: Across the Spider-Verse|tt9362722|2023|690|Saturn|https://en.wikipedia.org/wiki/Saturn_Award_for_Best_Animated_Film
+The Hunger Games: Mockingjay - Part 2|tt1951266|2015|684|Kids’ Choice Award|https://en.wikipedia.org/wiki/Kids%27_Choice_Award_for_Favorite_Movie_Actress
+The Sixth Sense|tt0167404|1999|672|Saturn|https://en.wikipedia.org/wiki/Saturn_Award_for_Best_Horror_Film
+Star Wars: Episode II - Attack of the Clones|tt0121765|2002|653|Saturn|https://en.wikipedia.org/wiki/Saturn_Award_for_Best_Special_Effects
+F1: The Movie|tt16311594|2025|634|Oscar|https://www.oscars.org/oscars/ceremonies/2026
+Hancock|tt0448157|2008|629|Kids’ Choice Award|https://en.wikipedia.org/wiki/Kids%27_Choice_Award_for_Favorite_Movie_Actor
+How to Train Your Dragon 2|tt1646971|2014|621|Golden Globe|https://en.wikipedia.org/wiki/Golden_Globe_Award_for_Best_Animated_Feature_Film
+Life of Pi|tt0454876|2012|609|Oscar|https://www.oscars.org/oscars/ceremonies/2013
+Ready Player One|tt1677720|2018|607|Saturn|https://en.wikipedia.org/wiki/Saturn_Award_for_Best_Science_Fiction_Film
+Casino Royale|tt0381061|2006|606|Saturn|https://en.wikipedia.org/wiki/Saturn_Award_for_Best_Action_or_Adventure_Film
+Madagascar: Escape 2 Africa|tt0479952|2008|603|Kids’ Choice Award|https://en.wikipedia.org/wiki/Kids%27_Choice_Award_for_Favorite_Animated_Movie
+War of the Worlds|tt0407304|2005|603|Saturn|https://en.wikipedia.org/wiki/Saturn_Award_for_Best_Performance_by_a_Younger_Actor
+I Am Legend|tt0480249|2007|585|Saturn|https://en.wikipedia.org/wiki/Saturn_Award_for_Best_Actor
+Mission: Impossible - Dead Reckoning Part One|tt9603212|2023|571|Saturn|https://en.wikipedia.org/wiki/Saturn_Award_for_Best_Action_or_Adventure_Film
+Star Wars: Episode V - The Empire Strikes Back|tt0080684|1980|550|Oscar|https://www.oscars.org/oscars/ceremonies/1981
+Dunkirk|tt5013056|2017|549|Oscar|https://www.oscars.org/oscars/ceremonies/2018
+American Sniper|tt2179136|2014|547|Oscar|https://www.oscars.org/oscars/ceremonies/2015
+Wicked: For Good|tt19847976|2025|540|Saturn|https://en.wikipedia.org/wiki/Saturn_Award_for_Best_Fantasy_Film
+World War Z|tt0816711|2013|540|Saturn|https://en.wikipedia.org/wiki/Saturn_Award_for_Best_Thriller_Film
+The Revenant|tt1663202|2015|533|Oscar|https://www.oscars.org/oscars/ceremonies/2016
+WALL·E|tt0910970|2008|527|Oscar|https://www.oscars.org/oscars/ceremonies/2009
+Sherlock Holmes|tt0988045|2009|524|Golden Globe|https://en.wikipedia.org/wiki/Golden_Globe_Award_for_Best_Actor_in_a_Motion_Picture_%E2%80%93_Musical_or_Comedy
+Meet the Fockers|tt0290002|2004|522|MTV Movie Award|https://en.wikipedia.org/wiki/MTV_Movie_Award_for_Best_Comedic_Performance
+Terminator 2: Judgment Day|tt0103064|1991|518|Oscar|https://www.oscars.org/oscars/ceremonies/1992
+Ghost|tt0099653|1990|505|Oscar|https://www.oscars.org/oscars/ceremonies/1991
+Toy Story 2|tt0120363|1999|497|Golden Globe|https://en.wikipedia.org/wiki/Golden_Globe_Award_for_Best_Motion_Picture_%E2%80%93_Musical_or_Comedy
+Twister|tt0117998|1996|494|BAFTA|https://en.wikipedia.org/wiki/BAFTA_Award_for_Best_Special_Visual_Effects
+Oz the Great and Powerful|tt1623205|2013|493|MTV Movie Award|https://en.wikipedia.org/wiki/MTV_Movie_Award_for_Best_Villain
+Bruce Almighty|tt0315327|2003|484|Kids’ Choice Award|https://en.wikipedia.org/wiki/Kids%27_Choice_Award_for_Favorite_Movie_Actor
+Star Wars: Episode VI - Return of the Jedi|tt0086190|1983|482|Oscar|https://www.oscars.org/oscars/ceremonies/1984
+Saving Private Ryan|tt0120815|1998|482|Oscar|https://www.oscars.org/oscars/ceremonies/1999
+Rise of the Planet of the Apes|tt1318514|2011|481|Saturn|https://en.wikipedia.org/wiki/Saturn_Award_for_Best_Science_Fiction_Film
+Hotel Transylvania 2|tt2510894|2015|475|Kids’ Choice Award|https://en.wikipedia.org/wiki/Kids%27_Choice_Award_for_Favorite_Animated_Movie
+Indiana Jones and the Last Crusade|tt0097576|1989|474|Oscar|https://www.oscars.org/oscars/ceremonies/1990
+The Hangover|tt1119646|2009|469|Golden Globe|https://en.wikipedia.org/wiki/Golden_Globe_Award_for_Best_Motion_Picture_%E2%80%93_Musical_or_Comedy
+Pretty Woman|tt0100405|1990|463|Golden Globe|https://en.wikipedia.org/wiki/Golden_Globe_Award_for_Best_Actress_in_a_Motion_Picture_%E2%80%93_Musical_or_Comedy
+300|tt0416449|2007|456|Saturn|https://en.wikipedia.org/wiki/Saturn_Award_for_Best_Action_or_Adventure_Film
+Beetlejuice Beetlejuice|tt2049403|2024|452|Saturn|https://en.wikipedia.org/wiki/Saturn_Award_for_Best_Fantasy_Film
+Pearl Harbor|tt0213149|2001|449|Oscar|https://www.oscars.org/oscars/ceremonies/2002
+1917|tt8579674|2019|446|Oscar|https://www.oscars.org/oscars/ceremonies/2020
+The Bourne Ultimatum|tt0440963|2007|442|Oscar|https://www.oscars.org/oscars/ceremonies/2008
+Les Misérables|tt1707386|2012|442|Oscar|https://www.oscars.org/oscars/ceremonies/2013
+A Star Is Born|tt1517451|2018|439|Oscar|https://www.oscars.org/oscars/ceremonies/2019
+The Exorcist|tt0070047|1973|430|Oscar|https://www.oscars.org/oscars/ceremonies/1974
+Django Unchained|tt1853728|2012|426|Oscar|https://www.oscars.org/oscars/ceremonies/2013
+Dances with Wolves|tt0099348|1990|424|Oscar|https://www.oscars.org/oscars/ceremonies/1991
+The Wolf of Wall Street|tt0993846|2013|423|Golden Globe|https://en.wikipedia.org/wiki/Golden_Globe_Award_for_Best_Actor_in_a_Motion_Picture_%E2%80%93_Musical_or_Comedy
+Dune|tt1160419|2021|422|Oscar|https://www.oscars.org/oscars/ceremonies/2022
+The King's Speech|tt1504320|2010|414|Oscar|https://www.oscars.org/oscars/ceremonies/2011
+Once Upon a Time in... Hollywood|tt7131622|2019|409|Oscar|https://www.oscars.org/oscars/ceremonies/2020
+Sonic the Hedgehog 2|tt12412888|2022|405|Kids’ Choice Award|https://en.wikipedia.org/wiki/Kids%27_Choice_Award_for_Favorite_Movie
+Gone with the Wind|tt0031381|1939|402|Oscar|https://www.oscars.org/oscars/ceremonies/1940
+Tron: Legacy|tt1104001|2010|400|Saturn|https://en.wikipedia.org/wiki/Saturn_Award_for_Best_Actor
+Superman Returns|tt0348150|2006|391|Saturn|https://en.wikipedia.org/wiki/Saturn_Award_for_Best_Fantasy_Film
+Raiders of the Lost Ark|tt0082971|1981|389|Oscar|https://www.oscars.org/oscars/ceremonies/1982
+Star Trek|tt0796366|2009|385|Oscar|https://www.oscars.org/oscars/ceremonies/2010
+Monsters vs. Aliens|tt0892782|2009|381|Saturn|https://en.wikipedia.org/wiki/Saturn_Award_for_Best_Animated_Film
+Mad Max: Fury Road|tt1392190|2015|380|Oscar|https://www.oscars.org/oscars/ceremonies/2016
+Sinners|tt31193180|2025|379|Oscar|https://www.oscars.org/oscars/ceremonies/2026
+True Lies|tt0111503|1994|378|Golden Globe|https://en.wikipedia.org/wiki/Golden_Globe_Award_for_Best_Actress_in_a_Motion_Picture_%E2%80%93_Musical_or_Comedy
+Slumdog Millionaire|tt1010048|2008|378|Oscar|https://www.oscars.org/oscars/ceremonies/2009
+Tenet|tt6723592|2020|376|Oscar|https://www.oscars.org/oscars/ceremonies/2021
+Batman Begins|tt0372784|2005|375|Saturn|https://en.wikipedia.org/wiki/Saturn_Award_for_Best_Fantasy_Film
+The Adventures of Tintin|tt0983193|2011|373|Golden Globe|https://en.wikipedia.org/wiki/Golden_Globe_Award_for_Best_Animated_Feature_Film
+The Golden Compass|tt0385752|2007|372|Oscar|https://www.oscars.org/oscars/ceremonies/2008
+Hitch|tt0386588|2005|371|Kids’ Choice Award|https://en.wikipedia.org/wiki/Kids%27_Choice_Award_for_Favorite_Movie_Actor
+Gone Girl|tt2267998|2014|370|Saturn|https://en.wikipedia.org/wiki/Saturn_Award_for_Best_Thriller_Film
+There's Something About Mary|tt0129387|1998|369|MTV Movie Award|https://en.wikipedia.org/wiki/MTV_Movie_Award_for_Movie_of_the_Year
+The Fugitive|tt0106977|1993|368|Oscar|https://www.oscars.org/oscars/ceremonies/1994
+Mary Poppins Returns|tt5028340|2018|362|Saturn|https://en.wikipedia.org/wiki/Saturn_Award_for_Best_Music
+Minority Report|tt0181689|2002|358|Saturn|https://en.wikipedia.org/wiki/Saturn_Award_for_Best_Science_Fiction_Film
+American Beauty|tt0169547|1999|356|Oscar|https://www.oscars.org/oscars/ceremonies/2000
+Apollo 13|tt0112384|1995|355|Oscar|https://www.oscars.org/oscars/ceremonies/1996
+Rain Man|tt0095953|1988|354|Oscar|https://www.oscars.org/oscars/ceremonies/1989
+The Great Gatsby|tt1343092|2013|353|Oscar|https://www.oscars.org/oscars/ceremonies/2014
+Alien: Romulus|tt18412256|2024|350|Saturn|https://en.wikipedia.org/wiki/Saturn_Award_for_Best_Horror_Film
+Speed|tt0111257|1994|350|Oscar|https://www.oscars.org/oscars/ceremonies/1995
+Rush Hour 2|tt0266915|2001|347|Kids’ Choice Award|https://en.wikipedia.org/wiki/Kids%27_Choice_Award_for_Favorite_Movie
+Pocahontas|tt0114148|1995|346|Oscar|https://www.oscars.org/oscars/ceremonies/1996
+The Flintstones|tt0109813|1994|341|Kids’ Choice Award|https://en.wikipedia.org/wiki/Kids%27_Choice_Award_for_Favorite_Movie_Actress
+Enchanted|tt0461770|2007|340|Saturn|https://en.wikipedia.org/wiki/Saturn_Award_for_Best_Fantasy_Film
+Indiana Jones and the Temple of Doom|tt0087469|1984|333|Oscar|https://www.oscars.org/oscars/ceremonies/1985
+Tomorrow Never Dies|tt0120347|1997|333|Saturn|https://en.wikipedia.org/wiki/Saturn_Award_for_Best_Actor
+Back to the Future Part II|tt0096874|1989|332|BAFTA|https://en.wikipedia.org/wiki/BAFTA_Award_for_Best_Special_Visual_Effects
+Free Guy|tt6264654|2021|331|MTV Movie Award|https://en.wikipedia.org/wiki/MTV_Movie_Award_for_Best_Comedic_Performance
+Meet the Parents|tt0212338|2000|330|MTV Movie Award|https://en.wikipedia.org/wiki/MTV_Movie_Award_for_Best_Comedic_Performance
+Black Swan|tt0947798|2010|330|Oscar|https://www.oscars.org/oscars/ceremonies/2011
+Seven|tt0114369|1995|329|MTV Movie Award|https://en.wikipedia.org/wiki/MTV_Movie_Award_for_Best_Villain
+Who Framed Roger Rabbit|tt0096438|1988|329|Oscar|https://www.oscars.org/oscars/ceremonies/1989
+The Perfect Storm|tt0177971|2000|328|BAFTA|https://en.wikipedia.org/wiki/BAFTA_Award_for_Best_Special_Visual_Effects
+Crocodile Dundee|tt0090555|1986|328|Golden Globe|https://en.wikipedia.org/wiki/Golden_Globe_Award_for_Best_Actor_in_a_Motion_Picture_%E2%80%93_Musical_or_Comedy
+Schindler's List|tt0108052|1993|322|Oscar|https://www.oscars.org/oscars/ceremonies/1994
+Green Book|tt6966692|2018|321|Oscar|https://www.oscars.org/oscars/ceremonies/2019
+Inglourious Basterds|tt0361748|2009|321|Oscar|https://www.oscars.org/oscars/ceremonies/2010
+The Conjuring|tt1457767|2013|321|Saturn|https://en.wikipedia.org/wiki/Saturn_Award_for_Best_Horror_Film
+A Beautiful Mind|tt0268978|2001|316|Oscar|https://www.oscars.org/oscars/ceremonies/2002
+As Good as It Gets|tt0119822|1997|314|Oscar|https://www.oscars.org/oscars/ceremonies/1998
+Knives Out|tt8946378|2019|312|Saturn|https://en.wikipedia.org/wiki/Saturn_Award_for_Best_Thriller_Film
+The Fault in Our Stars|tt2582846|2014|307|MTV Movie Award|https://en.wikipedia.org/wiki/MTV_Movie_Award_for_Movie_of_the_Year
+Close Encounters of the Third Kind|tt0075860|1977|306|Oscar|https://www.oscars.org/oscars/ceremonies/1978
+Chicago|tt0299658|2002|306|Oscar|https://www.oscars.org/oscars/ceremonies/2003
+Liar Liar|tt0119528|1997|302|MTV Movie Award|https://en.wikipedia.org/wiki/MTV_Movie_Award_for_Best_Comedic_Performance
+Elvis|tt3704428|2022|288|Golden Globe|https://en.wikipedia.org/wiki/Golden_Globe_Award_for_Best_Actor_in_a_Motion_Picture_%E2%80%93_Drama
+The Green Mile|tt0120689|1999|286|Saturn|https://en.wikipedia.org/wiki/Saturn_Award_for_Best_Action_or_Adventure_Film
+The Silence of the Lambs|tt0102926|1991|273|Oscar|https://www.oscars.org/oscars/ceremonies/1992
+The Fifth Element|tt0119116|1997|263|BAFTA|https://en.wikipedia.org/wiki/BAFTA_Award_for_Best_Special_Visual_Effects
+Parasite|tt6751668|2019|263|Oscar|https://www.oscars.org/oscars/ceremonies/2020
+Get Out|tt5052448|2017|259|Oscar|https://www.oscars.org/oscars/ceremonies/2018
+The Godfather|tt0068646|1972|250|Oscar|https://www.oscars.org/oscars/ceremonies/1973

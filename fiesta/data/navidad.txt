@@ -10,7 +10,7 @@
 ¿Qué se usa para cubrir los ojos al intentar romper una piñata?|Una venda/pañuelo|Un guante|Un gorro de cocina|Una bufanda de papel
 ¿Cómo se les llama en México a las bolsitas de dulces que se reparten en las posadas?|Aguinaldos|Canastas de Pascua|Calaveritas|Arras
 ¿Qué bebida caliente con fruta es típica de una posada mexicana?|Ponche de frutas/ponche|Horchata|Limonada|Agua de jamaica
-¿Cuál de estas frutas amarillas pequeñas es muy usada en el ponche mexicano?|Tejocote|Arándano|Sandía|Kiwi
+¿Qué fruta amarilla pequeña del espino se usa en el ponche mexicano?|Tejocote|Arándano|Sandía|Kiwi
 ¿Qué tallo dulce suele cortarse en bastones para el ponche?|Caña de azúcar/caña|Apio|Espárrago|Poro
 ¿Qué especia en raja da aroma al ponche navideño?|Canela|Comino|Orégano|Pimienta negra
 ¿Qué endulzante en forma de cono suele usarse en el ponche en México?|Piloncillo|Azúcar glas|Miel de abeja|Caramelo líquido
@@ -38,7 +38,7 @@
 ¿Qué señal siguieron los Reyes Magos según la tradición?|Una estrella|Un arcoíris|Una campana|Un cometa de papel
 ¿Cómo se llaman los tres Reyes Magos en la tradición popular mexicana?|Melchor, Gaspar y Baltasar|Hugo, Paco y Luis|Pedro, Juan y Lucas|José, Pablo y Manuel
 ¿Qué regalo de los Magos es un metal precioso?|Oro|Incienso|Mirra|Cedro
-¿Cuál de estos tríos corresponde a los regalos tradicionales de los Reyes Magos?|Oro, incienso y mirra|Plata, miel y sal|Trigo, vino y pan|Bronce, aceite y flores
+¿Cuáles fueron los tres regalos tradicionales de los Reyes Magos?|Oro, incienso y mirra|Plata, miel y sal|Trigo, vino y pan|Bronce, aceite y flores
 ¿Cuándo se celebra el Día de Reyes en México?|6 de enero|1 de enero|5 de febrero|28 de diciembre
 ¿Qué pan se comparte en México el Día de Reyes?|Rosca de Reyes/rosca|Pan de muerto|Bolillo|Chapata
 ¿Qué se oculta dentro de la Rosca de Reyes mexicana?|Muñeco del Niño Dios/muñeco/niño dios|Una campanita|Un cascabel|Una moneda de oro
@@ -89,7 +89,7 @@
 ¿Qué película animada cuenta cómo un cartero y un fabricante de juguetes cambian un pueblo helado?|Klaus|Frozen|Up|Mi villano favorito
 ¿Cómo se llama el sorteo donde cada persona recibe en secreto el nombre de alguien para regalarle?|Amigo secreto/intercambio/amigo invisible|Lotería|Tómbola de comida|Rifa de piñatas
 ¿Qué país se asocia con el origen de la costumbre moderna del árbol navideño decorado?|Alemania|Japón|Egipto|India
-¿En cuál de estos países cae la Navidad durante el verano?|Argentina|Canadá|Noruega|Finlandia
+¿En qué país con capital en Buenos Aires cae la Navidad durante el verano?|Argentina|Canadá|Noruega|Finlandia
 ¿Qué suele colocar la gente en una tarjeta navideña además de su firma?|Buenos deseos|La lista del súper|La tarea|Un recibo
 ¿Cómo se llama la noche del 31 de diciembre?|Nochevieja/fin de año|Nochebuena|Noche de Reyes|Noche de Paz
 ¿Cuántas uvas se comen tradicionalmente al sonar las campanadas de Año Nuevo?|Doce/12|Seis|Diez|Quince

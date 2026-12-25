@@ -1,0 +1,60 @@
+const {launch}=require('./browser.cjs'),assert=require('node:assert/strict');
+(async()=>{
+ const {browser,page,errors}=await launch();
+ const press=async(...keys)=>{for(const key of keys)await page.keyboard.press(key)};
+ const state=code=>page.evaluate(code);
+ const shot=async file=>{
+  await page.evaluate(()=>Promise.all([...document.images].map(x=>x.decode())));
+  await page.screenshot({path:'scratch/'+file+'.png'});
+ };
+ try{
+  await state(`p=initial();p.motion=p.audio=false;store();home("game4");
+    window.SalaTV={speak:id=>window.recId=id,cancel:()=>{}};
+    p.decks.bank4={length:BANK[4].length,last:-1,left:[BANK[4].findIndex(q=>q.a==="Toy Story 2"),0]}`);
+  await press('Enter','Enter');
+  assert.equal(await state("card(p.match).a"),'Titanic');
+  assert.equal(await state("document.querySelectorAll('.option,.genre').length"),0);
+  await press('Enter');await state("heard(window.recId,'Matrix','')");
+  assert.equal(await state('focusId'),'accept');
+  await press('Escape');assert.equal(await state("p.match.movieMisses"),0);
+  assert.equal(await state("focusId"),'write');
+  await press('ArrowLeft','Enter');await state("heard(window.recId,'Matrix','')");
+  await press('Enter');assert.equal(await state("p.match.movieMisses"),1);
+  assert.equal(await state("document.querySelector('.genre')"),null);
+  await press('ArrowRight','Enter');
+  await page.keyboard.type('Mi pobre angelito');await press('Enter');
+  assert.equal(await state("p.match.movieMisses"),2);assert.equal(await state("focusId"),'write');
+  assert.match(await state("document.querySelector('.genre').textContent"),/Drama romántico/);
+  assert(!await state("scene.textContent.includes('Titanic')"));
+  await shot('cine-pista');
+  await page.reload();await press('Enter');
+  assert.equal(await state("p.match.movieMisses"),2);
+  await press('ArrowRight','Enter');
+  assert(await state("!!layer.querySelector('.movie') && !!layer.querySelector('.genre')"));
+  await page.keyboard.type('Titanic');await press('Enter');
+  assert.equal(await state("p.match.entries[0].score"),20);
+  await press('Enter');assert.equal(await state("document.querySelector('.genre')"),null);
+  await press('ArrowRight','Enter');await page.keyboard.type('toy story ');await state("tap('letter2')");await shot('cine-teclado');await press('Enter');
+  assert(await state('p.match.success'));
+  await state("p.match=null;p.voice=false;home('game6')");
+  await press('Enter');await shot('famosos-modo');
+  await press('Enter');
+  assert.equal(await state('focusId'),'write');
+  assert.equal(await state("document.querySelectorAll('.option').length"),0);
+  await press('Enter');await page.keyboard.type(await state('fold(card(p.match).a)'));await press('Enter');
+  assert(await state('p.match.success'));
+  await state("p.match=null;store();home('game14')");await page.reload();
+  await state("setup(14)");
+  await state("p.decks.mix={length:14,left:[6],last:-1};newGame()");
+  assert.equal(await state('p.match.cat'),6);assert.equal(await state('p.match.choices.length'),0);
+  await state("p.match=null;setup(6);p.decks.bank6={length:125,last:-1,left:[105]};newGame();tap('options')");
+  assert.equal(await state('focusId'),'answer0');assert.equal(await state("document.querySelectorAll('.option').length"),4);
+  await shot('famosos-nba');
+  await state("p.match=null;setup(1);p.decks.bank1={length:BANK[1].length,last:-1,left:[0]};newGame()");
+  assert.match(await state("scene.textContent"),/15 %/);
+  await press('Enter');await page.keyboard.type('33');await press('Enter');
+  assert(await state('p.match.success'));assert.match(await state("scene.textContent"),/\$25 MXN a \$33 MXN/);
+  assert.deepEqual(errors,[]);
+  console.log('Pista y teclado de cine, dictado confirmado, guardado, selector de famosos, modo mixto y rango de precios verificados.');
+ }finally{await browser.close()}
+})()

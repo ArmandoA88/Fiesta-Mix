@@ -15,7 +15,15 @@ build="$(mktemp -d "$PWD/build/run-XXXXXXXX")"
 mkdir -p "$build/classes"
 node tools/bank.cjs
 "$tools/aapt2" compile --dir android/res -o "$build/res.zip"
-"$tools/aapt2" link -I "$platform" --manifest android/AndroidManifest.xml -A web -A android/assets -o "$build/app.apk" "$build/res.zip"
+manifest=android/AndroidManifest.xml
+if [[ "${FIESTA_SIDE_BY_SIDE:-0}" == 1 ]]; then
+  # A build signed with a new key can coexist with the original installation.
+  sed -e 's/package="mx.fiesta.sala"/package="mx.fiesta.sala.local"/' \
+      -e 's/android:name=".Fiesta"/android:name="mx.fiesta.sala.Fiesta"/' \
+      -e 's/android:label="Fiesta Mix"/android:label="Fiesta Mix 1.6"/' "$manifest" > "$build/AndroidManifest.xml"
+  manifest="$build/AndroidManifest.xml"
+fi
+"$tools/aapt2" link -I "$platform" --manifest "$manifest" -A web -A android/assets -o "$build/app.apk" "$build/res.zip"
 java -m jdk.compiler/com.sun.tools.javac.Main -Xlint:-options -source 8 -target 8 -bootclasspath "$tools/core-lambda-stubs.jar:$platform" -d "$build/classes" android/src/mx/fiesta/sala/*.java
 "$tools/d8" --min-api 26 --lib "$platform" --output "$build" "$build/classes/mx/fiesta/sala/"*.class
 (cd "$build" && zip -q app.apk classes.dex)
